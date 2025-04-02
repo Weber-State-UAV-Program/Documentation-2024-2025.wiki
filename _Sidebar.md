@@ -1,4 +1,4 @@
-# Overview
+## Overview
 * Project Intro
 * Deliverables
 * Diagrams
@@ -6,13 +6,13 @@
 * User Guide
 * Demo
 
-# Installation/Dependencies
+## Installation/Dependencies
 * Raspberry Pi 4 Setup
 * ROS2 Installation
 * Other dependencies
 * Development Environment Setup
 
-# Hardware
+## Hardware
 * IR Lighting System
 * Base Station Doors
 * LattePanda Delta3
@@ -20,7 +20,7 @@
 * Cube Pilot Orange Cube (FC)
 * Drone Peripherals
 
-# Software 
+## Software 
 * PX4
 * ROS2-PX4 Interface
 * uXRCE-DDS Bridge
@@ -30,9 +30,9 @@
 * Camera Calibration
 * QGroundControl
 
-# Testing
+## Testing
 * Testing Environment Setup
 * RC Control
 * Test Plan
 
-# SSH
+## Resources
