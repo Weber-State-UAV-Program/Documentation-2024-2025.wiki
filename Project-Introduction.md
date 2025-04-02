@@ -1,0 +1,1 @@
+This project is a continuation building upon the work of the 2023-2024 initial design team. It builds upon the autonomous drone and base station platform that was developed during the course of the 2023-2024 academic year. This project aims to develop precision landing capabilities, improved long range communication ability, and overall robustness of the system. 
