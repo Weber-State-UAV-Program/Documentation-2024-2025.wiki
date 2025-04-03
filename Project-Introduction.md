@@ -1,6 +1,6 @@
 # Description
 
-This project aims to continue development and improve upon an aerial autonomous
+This project aims to continue development and improve upon an autonomous
 drone platform to facilitate data collection. It is a continuation of the autonomous
 drone and base station project completed in April 2024 by the Aerial Robotics
 Group. This project address the limitations of the previous design and integrates functionality that
@@ -12,4 +12,4 @@ module and its corresponding firmware, to improve the long range communication a
 
 # Purpose
 
-The purpose of this project is to create an autonomous, fully self-sustaining aerial platform capable of performing routine data collection missions. In many different scenarios, the use of an autonomous aerial robotic system to aid in data collection could significantly improve the quantity and quality of data, as well as the man hours required to collect said data. quality, and man hours associated with the collection of said data. This project addresses the need for a robust, and fully autonomous robotic solution for outdoor data collection. 
+The purpose of this project is to create an autonomous, fully self-sustaining aerial platform capable of performing routine data collection missions. In many different scenarios, the use of an autonomous aerial robotic system to aid in data collection could significantly improve the quantity and quality of data, as well as the man hours required to collect said data. quality, and man hours associated with the collection of said data. The previous project, while functional, lacked the ability to perform fully autonomous missions from mission acquisition, to takeoff, mission execution, and finally precision landing. With this continuation project, we have implemented functionality that allows the platform to perform all steps reliably, a large step closer toward fulfilling its original intended purpose. 
