@@ -9,7 +9,4 @@ integrating autonomous precision landing within a base station, which the projec
 robustness and utilization of the onboard communication systems, particularly the LoRa
 module and its corresponding firmware, to improve the long range communication abilities of the system. 
 
-
-# Purpose
-
 The purpose of this project is to create an autonomous, fully self-sustaining aerial platform capable of performing routine data collection missions. In many different scenarios, the use of an autonomous aerial robotic system to aid in data collection could significantly improve the quantity and quality of data, as well as the man hours required to collect said data. The previous project, while functional, lacked the ability to perform fully autonomous missions from mission acquisition, to takeoff, mission execution, and finally, precision landing. With this continuation project, we have implemented functionality that allows the platform to perform all steps reliably, a large step closer toward fulfilling its original intended purpose. 
