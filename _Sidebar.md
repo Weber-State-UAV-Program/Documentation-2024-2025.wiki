@@ -37,4 +37,4 @@
 * [Test Plan]()
 
 ## Resources
-* [Flight Videos](/Flight-Videos)
+* [Flight Videos](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Flight-Videos)
