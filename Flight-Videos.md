@@ -1,6 +1,31 @@
-# Bad Flights
-* [Legs Break](https://www.youtube.com/watch?v=ojC6mBIDL7g&list=PLfGiCi4cOeXOh3_1IzDz0Vi45AXma8y93)
+## Flight Videos
 
-# Good Flights
-* []()
+> **Note:** The videos shown here do not represent the full set of flight tests performed. Many additional tests were conducted but not recorded, or the footage was deleted due to limited phone storage capacity.
+
+* [Legs Break](https://www.youtube.com/watch?v=ojC6mBIDL7g&list=PLfGiCi4cOeXOh3_1IzDz0Vi45AXma8y93)
+* [Test Board w/out Troughs - 1](https://www.youtube.com/watch?v=T619VNm10Lo&list=PLfGiCi4cOeXOh3_1IzDz0Vi45AXma8y93)
+* [Test Board w/out Troughs - 2](https://www.youtube.com/watch?v=MdHVvERQKKY&list=PLfGiCi4cOeXOh3_1IzDz0Vi45AXma8y93)
+* [Test Board w/out Troughs - 3](https://www.youtube.com/watch?v=Hr4bCw9dwME&list=PLfGiCi4cOeXOh3_1IzDz0Vi45AXma8y93)
+* [Test Board w/out Troughs - 4](https://www.youtube.com/watch?v=uY1Zlot2YvM&list=PLfGiCi4cOeXOh3_1IzDz0Vi45AXma8y93)
+* [Test Board w/out Troughs - 5](https://www.youtube.com/watch?v=UAe7hY8YavI&list=PLfGiCi4cOeXOh3_1IzDz0Vi45AXma8y93)
+* [Test Board w/out Troughs - 6](https://www.youtube.com/watch?v=9s7jNJHVW8k&list=PLfGiCi4cOeXOh3_1IzDz0Vi45AXma8y93)
+* [Test Board w/out Troughs - 7](https://www.youtube.com/watch?v=7qTgBLyeWcs&list=PLfGiCi4cOeXOh3_1IzDz0Vi45AXma8y93)
+* [Test Board w/out Troughs - 8](https://www.youtube.com/watch?v=AOwLYVDkDLM&list=PLfGiCi4cOeXOh3_1IzDz0Vi45AXma8y93)
+* [Test Board w/out Troughs - 9](https://www.youtube.com/watch?v=0BM6CmWnF4w&list=PLfGiCi4cOeXOh3_1IzDz0Vi45AXma8y93)
+* [Test Board w/out Troughs - 10](https://www.youtube.com/watch?v=tJNaSfOmwGw&list=PLfGiCi4cOeXOh3_1IzDz0Vi45AXma8y93)
+* [Test Board w/out Troughs - 11](https://www.youtube.com/watch?v=9IunDGTSo-U&list=PLfGiCi4cOeXOh3_1IzDz0Vi45AXma8y93)
+* [Test Board with Troughs - 1](https://www.youtube.com/watch?v=gtdeDnAxjFA&list=PLfGiCi4cOeXOh3_1IzDz0Vi45AXma8y93)
+* [Test Board with Troughs - 2](https://www.youtube.com/watch?v=rImtzlPvjbU&list=PLfGiCi4cOeXOh3_1IzDz0Vi45AXma8y93)
+* [Test Board with Troughs - 3](https://www.youtube.com/watch?v=OxE8otN75qE&list=PLfGiCi4cOeXOh3_1IzDz0Vi45AXma8y93)
+* [Test Board with Troughs - 4](https://www.youtube.com/watch?v=M1jx1nTO6NA&list=PLfGiCi4cOeXOh3_1IzDz0Vi45AXma8y93)
+* [Test Board with Troughs - 5](https://www.youtube.com/watch?v=THV2QHlLHuc&list=PLfGiCi4cOeXOh3_1IzDz0Vi45AXma8y93)
+* [Test Board with Troughs - 6](https://www.youtube.com/watch?v=CFhVbjeo_tQ&list=PLfGiCi4cOeXOh3_1IzDz0Vi45AXma8y93)
+* [Test Board with Troughs - 7](https://www.youtube.com/watch?v=qWPvMFfj7EM&list=PLfGiCi4cOeXOh3_1IzDz0Vi45AXma8y93)
+* [On Base Station - 1](https://www.youtube.com/watch?v=JOOor1TU_jA&list=PLfGiCi4cOeXOh3_1IzDz0Vi45AXma8y93)
+* [On Base Station - 1]()
+* [On Base Station - 1]()
+* [On Base Station - 1]()
+* [On Base Station - 1]()
+* [On Base Station - 1]()
+* [On Base Station - 1]()
 
