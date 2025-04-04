@@ -1,0 +1,6 @@
+# Bad Flights
+* []()
+
+# Good Flights
+* []()
+
