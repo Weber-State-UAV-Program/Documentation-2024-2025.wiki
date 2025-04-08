@@ -13,6 +13,8 @@ The LattePanda runs a service on boot that does the following:\
 `cd ARG-Drone-2024-2025/arg_workspace_2024`\
 `ros2 launch arg_basestation_pkg launch.py` 
 
+The service is located in the following folder: `/etc/systemd/system/ros_nodes_startup.service`
+
 The launch file runs three nodes: 
 
 1. base_exec - The node that communicates the door status to the drone and calculates the distance from the drone to the base station.
