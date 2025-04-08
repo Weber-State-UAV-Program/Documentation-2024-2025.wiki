@@ -8,8 +8,7 @@ purpose.
 <img width="400" alt="LattePanda_Pinout" src="https://github.com/user-attachments/assets/dd78bc72-ac59-4039-bedd-02ecc11efd64" />
 
 The LattePanda runs a service on boot that does the following:
-`cd ARG-Drone-2024-2025/arg_workspace_2024
-
-ros2 launch arg_basestation_pkg launch.py` 
+`cd ARG-Drone-2024-2025/arg_workspace_2024`
+`ros2 launch arg_basestation_pkg launch.py` 
 
 >**Note:**  See the [LattePanda Delta3 Official Website](https://docs.lattepanda.com/content/3rd_delta_edition/io_playability/) for additional help.
