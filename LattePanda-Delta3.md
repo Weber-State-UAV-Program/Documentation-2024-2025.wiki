@@ -13,4 +13,10 @@ The LattePanda runs a service on boot that does the following:
 
 `ros2 launch arg_basestation_pkg launch.py`
 
+The launch file runs three nodes: 
+
+1. base_exec - The node that communicates the door status to the drone and calculates the distance from the drone to the base station.
+2. io_controller - This node controls all the pins on the LattePanda. It contains the state machine that dictates the doors opening and closing, controls the relay pins, and determines when it is too dark outside for the AprilTags to be seen by the drone camera based on the data from the [Ambient Light Processing PCB]().
+3. solar - Basically just spits out a bunch of information from the charge controller inside the base station. It will not work unless the RS232 cable is connected to both the LattePanda and the charge controller. No data will display from the node if the solar panel is not connected to the cables attached to the base station.
+
 >**Note:**  See the [LattePanda Delta3 Official Website](https://docs.lattepanda.com/content/3rd_delta_edition/io_playability/) for additional help.
