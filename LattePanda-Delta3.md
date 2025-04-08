@@ -2,7 +2,7 @@ The base station hosts an onboard computer titled the LattePanda Delta 3. It man
 ***  
 
 # Pinout Usage
-The following displays the full pinout of the LattePanda Delta3 alongside the pins that are being used (in Red) and for what 
+The following displays the full pinout of the LattePanda Delta3 alongside the pins that are being used (colored in red) and for what 
 purpose.
 
 <img width="400" alt="lattepanda_full_pinout" src="https://github.com/user-attachments/assets/df9d9953-b9c1-4a66-8b37-5d52202b347b" />
