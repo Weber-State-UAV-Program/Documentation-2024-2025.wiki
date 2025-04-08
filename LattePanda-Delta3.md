@@ -24,8 +24,8 @@ The launch file runs three nodes:
 
 # Opening and Closing the doors
 If you want to open or close the doors, follow these steps:
-1. Make sure the service is still running or you are actively running the launch.py file manually
-2. Open a new terminal and navigate to /ARG-Drone-2024-2025/arg_workspace_2024
+1. Make sure the io_controller node is running.
+2. Open a new terminal and navigate to /ARG-Drone-2024-2025/arg_workspace_2024.
 3. Run this command to open the doors: `ros2 topic pub /base_exec/door_cmd arg_interfaces/DoorCmd "{cmd: 0}"`
 4. To close the doors: `ros2 topic pub /base_exec/door_cmd arg_interfaces/DoorCmd "{cmd: 1}"`
 
