@@ -15,7 +15,7 @@
 ## Hardware
 * [IR Lighting System]()
 * [Base Station Doors]()
-* [LattePanda Delta3]()
+* [LattePanda Delta3](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/LattePanda-Delta3)
 * [LoRa]()
 * [Cube Pilot Orange Cube (FC)]()
 * [Drone Peripherals]()
