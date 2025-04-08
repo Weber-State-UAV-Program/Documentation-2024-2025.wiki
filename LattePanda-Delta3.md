@@ -22,4 +22,11 @@ The launch file runs three nodes:
 > `source install/setup.bash`\
 > `ros2 launch arg_basestation_pkg launch.py`
 
+# Opening and Closing the doors
+If you want to open or close the doors, follow these steps:
+1. Make sure the service is still running or you are actively running the launch.py file manually
+2. Open a new terminal and navigate to /ARG-Drone-2024-2025/arg_workspace_2024
+3. Run this command to open the doors:\ `ros2 topic pub /base_exec/door_cmd arg_interfaces/DoorCmd "{cmd: 0}"`
+4. If you need to close the doors, run this command instead:\ `ros2 topic pub /base_exec/door_cmd arg_interfaces/DoorCmd "{cmd: 1}"`
+
 >**Note:**  See the [LattePanda Delta3 Official Website](https://docs.lattepanda.com/content/3rd_delta_edition/io_playability/) for additional help.
