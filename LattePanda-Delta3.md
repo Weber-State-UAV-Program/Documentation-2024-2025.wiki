@@ -7,10 +7,8 @@ purpose.
 <img width="400" alt="lattepanda_full_pinout" src="https://github.com/user-attachments/assets/df9d9953-b9c1-4a66-8b37-5d52202b347b" />
 <img width="400" alt="LattePanda_Pinout" src="https://github.com/user-attachments/assets/dd78bc72-ac59-4039-bedd-02ecc11efd64" />
 
-The LattePanda runs a service on boot that does the following:
-
-`cd ARG-Drone-2024-2025/arg_workspace_2024`
-
+The LattePanda runs a service on boot that does the following:\
+`cd ARG-Drone-2024-2025/arg_workspace_2024`\
 `ros2 launch arg_basestation_pkg launch.py` 
 
 The launch file runs three nodes: 
@@ -20,8 +18,8 @@ The launch file runs three nodes:
 3. solar - Basically just spits out a bunch of information from the charge controller inside the base station. It will not work unless the RS232 cable is connected to both the LattePanda and the charge controller. No data will display from the node if the solar panel is not connected to the cables attached to the base station.
 
 > **WARNING:**  There is no way to view the logs of the individual nodes running while running the service. If you want to see the logs live in the terminal, you need to stop the service **Need to add help for starting and stopping a service here** and run the following commands in /ARG-Drone-2024-2025/arg_workspace_2024:\
-> `colcon build\
-> source install/setup.bash\
-> ros2 launch arg_basestation_pkg launch.py`
+> `colcon build`\
+> `source install/setup.bash`\
+> `ros2 launch arg_basestation_pkg launch.py`
 
 >**Note:**  See the [LattePanda Delta3 Official Website](https://docs.lattepanda.com/content/3rd_delta_edition/io_playability/) for additional help.
