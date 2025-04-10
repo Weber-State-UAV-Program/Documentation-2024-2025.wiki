@@ -26,13 +26,6 @@ The launch file runs three nodes:
 > `source install/setup.bash`\
 > `ros2 launch arg_basestation_pkg launch.py`
 
-# Opening and Closing the doors
-If you want to open or close the doors, follow these steps:
-1. Make sure the io_controller node is running.
-2. Open a new terminal and navigate to /ARG-Drone-2024-2025/arg_workspace_2024.
-3. Run this command to open the doors: `ros2 topic pub /base_exec/door_cmd arg_interfaces/DoorCmd "{cmd: 0}"`
-4. To close the doors: `ros2 topic pub /base_exec/door_cmd arg_interfaces/DoorCmd "{cmd: 1}"`
-
 # Auto Start on Power
 Currently, the LattePanda is configured in the BIOS to turn on automatically when it gets power. It is able to do this through the RTC battery (CR927 3V). If that battery is drained, the LattePanda will not auto start when it gets power. According to the Official LattePanda Delta3 website, the battery is supposed to charge up when the LattePanda has power, but the battery was completely dead halfway through our senior project. We bought about 10 extra batteries in case this happens again, so the battery can be replaced. They should be located in one of the amazon boxes at our desk in the senior project room. Be careful not to flick off any components on the LattePanda PCB when replacing the battery.
 
