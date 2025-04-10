@@ -1,6 +1,13 @@
 # AprilTags
 
 # PCBs
+Two custom PCBs were printed for the project this year. [Here](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/IR_System.zip) is a zipped file containing the KiCAD files for both of them.
 ## Ambient Light Processing
+[light_sense.zip](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/IR_System/light_sense.zip)
+![20250329_173029](https://github.com/user-attachments/assets/652f3470-51a2-4e79-b38f-00e7c02f7c13)
+
 ## PWM Control
+[pwm_ctrl.zip](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/IR_System/pwm_ctrl.zip)
+![20250329_173045](https://github.com/user-attachments/assets/fe396964-43d1-4fff-8fa2-378d48d88afa)
+
 > **WARNING:** There was no need for the second ground connection since the two JST 2-pin connectors for PWM and Power use the same ground, so there is a dangling ground wire that is not connected to anything. 
