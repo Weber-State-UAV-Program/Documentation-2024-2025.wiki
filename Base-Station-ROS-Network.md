@@ -7,3 +7,5 @@
 ## io_controller
 
 ## solar_node
+
+## basestation_adc_node
