@@ -1,7 +1,15 @@
 # Opening/Closing Doors Logic
-A complete rewrite of the logical flow for how the base station doors open/close was completed for this year's project. Originally, two analog pins were being used as digital pins to determine when one of each pair of limit switches was being tripped. This was how they determined when the doors were open or closed and when to stop the motor. These two pins no longer work as they did before. We are suspicious that the pins are fried. We had to switch to using a single digital pin because there were no remaining analog pins that worked and this was the last available digital pin that worked. We routed all four limit switches to the same digital pin on the LattePanda (see [LattePanda Page]() for the full pinout of the used pins). This required a change in determining when the doors were open and which direction to set the motor when we wanted to open or close the doors. The following state machine was implemented to open and close the doors: **INSERT DOORS STATE MACHINE**
+A complete rewrite of the logical flow for how the base station doors open/close was completed for this year's project. Originally, two analog pins were being used as digital pins to determine when one of each pair of limit switches was being tripped. This was how they determined when the doors were open or closed and when to stop the motor. These two pins no longer work as they did before. We are suspicious that the pins are fried. We had to switch to using a single digital pin because there were no remaining analog pins that worked and this was the last available digital pin that worked. We routed all four limit switches to the same digital pin on the LattePanda (see [LattePanda Page](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/LattePanda-Delta3) for the full pinout of the used pins). This required a change in determining when the doors were open and which direction to set the motor when we wanted to open or close the doors. The following state machine was implemented to open and close the doors: **INSERT DOORS STATE MACHINE**
 
 # Determining whether the doors are open or closed
 A file called "doors_open.txt" is created in **INSERT DIRECTORY WHERE FILE IS CREATED** when the doors are opened that is then deleted when the doors are closed. Since this is non-volatile memory, upon starting the io_controller node, we simply check if that exact file name exists in a specific path. If it does, we know the doors are open, otherwise the doors must be closed. Even if we got stuck halfway through opening or closing the doors, the next command to open or close the doors should still work because the file is created or deleted only after a limit switch is triggered which only happens when the doors have been completely opened or closed. 
 
 # Opening and closing the doors
+## From the Base Station
+1. Make sure the io_controller node is running.
+2. Open a new terminal and navigate to /ARG-Drone-2024-2025/arg_workspace_2024.
+3. Run this command to open the doors: `ros2 topic pub /base_exec/door_cmd arg_interfaces/DoorCmd "{cmd: 0}"`
+4. To close the doors: `ros2 topic pub /base_exec/door_cmd arg_interfaces/DoorCmd "{cmd: 1}"`
+
+## From the Drone
+The Drone can command the doors to open or close through QGroundControl. Go [here]() for more details.
