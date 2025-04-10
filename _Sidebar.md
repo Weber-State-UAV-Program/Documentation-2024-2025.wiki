@@ -13,7 +13,7 @@
 * [Development Environment Setup]()
 
 ## Hardware
-* [IR Lighting System]()
+* [IR Lighting System](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/IR-Lighting-System)
 * [Base Station Doors](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Base-Station-Doors)
 * [LattePanda Delta3](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/LattePanda-Delta3)
 * [LoRa]()
