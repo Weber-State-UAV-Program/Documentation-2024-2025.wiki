@@ -24,7 +24,7 @@ This node does not work currently. This is why it is not included in the launch 
 4. To close the doors: `ros2 topic pub /base_exec/door_cmd arg_interfaces/DoorCmd "{cmd: 1}"`
 
 ## From the Drone
-The Drone can command the doors to open or close through QGroundControl. Go [here]() for more details.
+The Drone can command the doors to open or close through QGroundControl. Go [here](Weber-State-UAV-Program/Documentation-2024-2025/wiki/QGroundControl) for more details.
 
 # Opening/Closing Doors Logic
 A complete rewrite of the logical flow for how the base station doors open/close was completed for this year's project. Originally, two analog pins were being used as digital pins to determine when one of each pair of limit switches was being tripped. This was how they determined when the doors were open or closed and when to stop the motor. These two pins no longer work as they did before. We are suspicious that the pins are fried. We had to switch to using a single digital pin because there were no remaining analog pins that worked and this was the last available digital pin that worked. We routed all four limit switches to the same digital pin on the LattePanda (see [LattePanda Page](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/LattePanda-Delta3) for the full pinout of the used pins). This required a change in determining when the doors were open and which direction to set the motor when we wanted to open or close the doors. The following state machine was implemented to open and close the doors: **INSERT DOORS STATE MACHINE**
