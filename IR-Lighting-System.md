@@ -1,6 +1,11 @@
 # AprilTags
-The base station hosts 4 IR backlit AprilTags. The tags were made using 3D-printed frames, an IR LED strip, acrylic sheets, and non-reflective black adhesive material (for the individual AprilTag designs). The two outer tags are wired through drag chains that guide the wires down through the base station and onto the PWM Control board. There is an XT60 connector on either end of the base station that can be unplugged to disconnect power to the outer AprilTags. If the doors need to be manually opened all the way, these XT60 connectors MUST be unplugged.
+The base station hosts 4 IR backlit AprilTags. The tags were made using 3D-printed frames, an IR LED strip, acrylic sheets, and non-reflective black adhesive material (for the individual AprilTag designs).
 ![AprilTags](https://github.com/user-attachments/assets/1bad2f5f-0e9f-47dc-93ce-fb1b21ba4034)
+
+## Wiring
+The two outer tags are wired through drag chains that guide the wires down through the base station, connect to the central tags wiring, and plug into the PWM Control board. There is an XT60 connector on either end of the base station that can be unplugged to disconnect power to the outer AprilTags. If the doors need to be manually opened all the way, these XT60 connectors MUST be unplugged.
+![outer_tags_wiring](https://github.com/user-attachments/assets/8f97970c-2eeb-4da0-86dc-9892f5e80dcd)
+
 
 # PCBs
 Two custom PCBs were printed for the project this year. [Here](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/IR_System.zip) is a zipped file containing the KiCAD files for both of them.
