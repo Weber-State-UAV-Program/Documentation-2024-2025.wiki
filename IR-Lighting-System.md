@@ -1,4 +1,6 @@
 # AprilTags
+The base station hosts 4 IR backlit AprilTags. The tags were made using 3D-printed frames, an IR LED strip, acrylic sheets, and non-reflective black adhesive material.
+![AprilTags](https://github.com/user-attachments/assets/1bad2f5f-0e9f-47dc-93ce-fb1b21ba4034)
 
 # PCBs
 Two custom PCBs were printed for the project this year. [Here](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/IR_System.zip) is a zipped file containing the KiCAD files for both of them.
