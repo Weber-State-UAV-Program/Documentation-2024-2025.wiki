@@ -13,4 +13,4 @@ The purpose of this PCB is to ...
 [pwm_ctrl.zip](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/IR_System/pwm_ctrl.zip)
 ![20250329_173045](https://github.com/user-attachments/assets/fe396964-43d1-4fff-8fa2-378d48d88afa)
 
-> **Note:** There was no need for the second ground connection since the two JST 2-pin connectors for PWM and Power use the same ground, so there is a dangling ground wire that is not connected to anything. 
+> **Note:** There was no need for the second ground connection since the two JST 2-pin connectors for PWM and +12V use the same ground, so there is a dangling ground wire that is not connected to anything. 
