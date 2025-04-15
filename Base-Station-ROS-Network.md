@@ -1,6 +1,8 @@
 # RQT Graph
+![rqt_graph](https://github.com/user-attachments/assets/8b8cb74e-5971-46e8-ba69-98f609f297c6)
 
 # Nodes
+Three nodes run upon booting up the LattePanda as seen in the RQT graph above. The code for each of them is listed below.
 
 ## base_exec
 [Code](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_basestation_pkg/arg_basestation_pkg/base_exec.py)
@@ -12,7 +14,7 @@
 [Code](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_basestation_pkg/arg_basestation_pkg/solar_node.py)
 
 ## basestation_adc_node
-This node does not work currently. This is why it is not included in the launch file we are using. It requires a raspberrypi. We did not have an extra and since this node was not pertinent to our continuation project, we did not bother buying a new raspberrypi.
+This node does not work currently. This is why it is not included in the launch file we are using. It requires a raspberrypi inside the base station. We did not have an extra and since this node was not pertinent to our continuation project, we did not bother buying a new raspberrypi.
 
 [Code](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_basestation_pkg/arg_basestation_pkg/basestation_adc_node.py)
 
