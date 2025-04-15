@@ -1,7 +1,6 @@
 # Threshold Deliverables (Requirements)
 * The Drone shall detect an April Tag from 5 meters above it
-* The Drone shall enter an autonomous landing state when an April Tag is
-* detected, and landing is initiated
+* The Drone shall enter an autonomous landing state when an April Tag is detected, and landing is initiated
 * The Drone shall self-center over an April Tag as it descends
 * The Drone shall incorporate downward facing LiDAR to determine its altitude
 * The Drone shall use altitude measurements from LiDAR to descend
@@ -27,8 +26,7 @@
 * The drone will land on an April Tag mounted on a surface of the Base Station
 
 # Feature Deliverables (Should)
-* The drone should autonomously land within the Base Station without making contact to the Base Station doors
-* With and without visible light
+* The drone should autonomously land within the Base Station without making contact to the Base Station doors with and without visible light
 * The drone should periodically relay the following data to the Base Station within a 500m radius:
   * Battery Life
   * Status
