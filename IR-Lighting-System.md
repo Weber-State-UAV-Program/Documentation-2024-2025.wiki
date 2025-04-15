@@ -10,8 +10,9 @@ The two outer tags are wired through drag chains that guide the wires down throu
 
 # PCBs
 Two custom PCBs were printed for the project this year. [Here](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/IR_System.zip) is a zipped file containing the KiCAD files for both of them.
+
 ## Ambient Light Processing
-The purpose of this PCB is to ...
+This PCB fulfills [Threshold Requirements](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Deliverables#threshold-deliverables-requirements) 9.a and 9.c.
 [light_sense.zip](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/IR_System/light_sense.zip)
 ![20250329_173029](https://github.com/user-attachments/assets/652f3470-51a2-4e79-b38f-00e7c02f7c13)
 
