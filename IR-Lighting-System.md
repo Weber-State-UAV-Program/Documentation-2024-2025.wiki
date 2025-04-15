@@ -5,8 +5,7 @@ The base station hosts 4 IR backlit AprilTags. The tags were made using 3D-print
 ## Wiring
 The two outer tags are wired through drag chains that guide the wires down through the base station, connect to the central tags wiring, and plug into the PWM Control board. There is an XT60 connector on either end of the base station that can be unplugged to disconnect power to the outer AprilTags. If the doors need to be manually opened all the way, these XT60 connectors MUST be unplugged.\
 <img src="https://github.com/user-attachments/assets/8f97970c-2eeb-4da0-86dc-9892f5e80dcd" width=400 height=700>
-
-![aprilTag_inner_wiring](https://github.com/user-attachments/assets/4cb90532-d53b-472c-9d46-0b41f1c432a6)
+<img src="https://github.com/user-attachments/assets/4cb90532-d53b-472c-9d46-0b41f1c432a6" width=400 height=700>
 
 
 # PCBs
