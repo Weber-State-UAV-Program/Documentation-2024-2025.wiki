@@ -2,7 +2,7 @@
 ![rqt_graph](https://github.com/user-attachments/assets/8b8cb74e-5971-46e8-ba69-98f609f297c6)
 
 # Nodes
-Three nodes run upon booting up the LattePanda as seen in the RQT graph above. The code for each of them is listed below.
+Three nodes run upon booting up the LattePanda as seen in the RQT graph above. The code listing for each node is listed below.
 
 ## base_exec
 [Code](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_basestation_pkg/arg_basestation_pkg/base_exec.py)
