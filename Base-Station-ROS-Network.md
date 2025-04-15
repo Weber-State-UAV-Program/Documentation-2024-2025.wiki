@@ -1,5 +1,5 @@
 # RQT Graph
-The following graph illustrates the connections between topics and nodes controlled by the [base station computer](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/LattePanda-Delta3).
+The following graph illustrates the connections between ROS topics and nodes controlled by the [base station computer](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/LattePanda-Delta3).
 ![rqt_graph](https://github.com/user-attachments/assets/8b8cb74e-5971-46e8-ba69-98f609f297c6)
 
 # Nodes
