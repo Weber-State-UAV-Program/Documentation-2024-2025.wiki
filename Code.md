@@ -20,6 +20,7 @@
 [door_close_mode.cpp](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_drone_pkg/src/door_close_mode.cpp)\
 [Include Files](/Weber-State-UAV-Program/ARG-Drone-2024-2025/tree/main/arg_workspace_2024/src/arg_drone_pkg/include/arg_drone_pkg)\
 [Launch Files](/Weber-State-UAV-Program/ARG-Drone-2024-2025/tree/main/arg_workspace_2024/src/arg_drone_pkg/launch)\
+[Config Files](/Weber-State-UAV-Program/ARG-Drone-2024-2025/tree/main/arg_workspace_2024/src/arg_drone_pkg/cfg)\
 [CMakeLists.txt](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_drone_pkg/CMakeLists.txt)\
 [package.xml](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_drone_pkg/package.xml)
 
