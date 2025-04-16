@@ -3,21 +3,44 @@ The following graph illustrates the connections between ROS topics and nodes con
 ![rqt_graph](https://github.com/user-attachments/assets/8b8cb74e-5971-46e8-ba69-98f609f297c6)
 
 # Nodes
-Three nodes run upon booting up the LattePanda as seen in the RQT graph above. The code listing for each node is listed below.
+Three nodes run upon booting up the LattePanda as seen in the RQT graph above. The code listing for each node is listed in the [Code](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Code) page.
 
 ## base_exec
-[Code](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_basestation_pkg/arg_basestation_pkg/base_exec.py)
+This node communicates the door status to the drone and calculates the distance from the drone to the base station.
 
-## io_controller
-[Code](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_basestation_pkg/arg_basestation_pkg/io_controller.py)
-
+## io_controller 
+This node controls all the pins on the LattePanda. It contains the state machine that dictates the doors opening and closing, controls the relay pins, and determines when it is too dark outside for the [AprilTags](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/IR-Lighting-System#apriltags) to be seen by the drone camera based on the data from the [Ambient Light Processing PCB](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/IR-Lighting-System#ambient-light-processing).
+ 
 ## solar_node
-[Code](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_basestation_pkg/arg_basestation_pkg/solar_node.py)
+This node spits out a bunch of information from the solar charge controller inside the base station. It will not work unless the RS232 cable is connected to both the LattePanda and the charge controller. No data will display from the node if the solar panel is not connected to the corresponding connectors on the base station.
 
 ## basestation_adc_node
-This node does not work currently. This is why it is not included in the launch file we are using. It requires a raspberrypi inside the base station. We did not have an extra and since this node was not pertinent to our continuation project, we did not bother buying a new raspberrypi.
+This node does not work currently. It requires a raspberrypi inside the base station. We did not have an extra and since this node was not pertinent to our continuation project, we did not bother buying a new raspberrypi. For this reason, it is not included in the launch file we are using.
 
-[Code](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_basestation_pkg/arg_basestation_pkg/basestation_adc_node.py)
+## Starting the ROS Nodes
+
+### Startup Service
+The LattePanda runs a service on boot that starts the nodes automatically with the following terminal conmands:\
+`cd ARG-Drone-2024-2025/arg_workspace_2024`\
+`ros2 launch arg_basestation_pkg launch.py` 
+
+Note that the service doesn't actually build the package before launching the nodes, so the service will use whatever build is in the build directory. If you need to use the latest changes, you will need to stop the service\ 
+>`sudo systemctl stop ros_nodes_startup.service`\
+ rebuild the package,\
+> `colcon build`\
+> `source install/setup.bash`\
+ then start the service again\
+>`sudo systemctl start ros_nodes_startup.service`
+
+The launch file runs io_controller.py, base_exec.py, and solar_node.py.
+
+The service is located in the following folder: `/etc/systemd/system/ros_nodes_startup.service`
+
+> **INFO:**  There is no way to view the logs of the individual nodes running while running the service. If you want to see the logs live in the terminal, you need to stop the service and run the nodes manually.
+
+### Manually Running Nodes
+ You can manually run all three nodes by running the launch file in /ARG-Drone-2024-2025/arg_workspace_2024:\
+> `ros2 launch arg_basestation_pkg launch.py`
 
 # Opening and closing the doors
 ## From the Base Station
@@ -30,7 +53,7 @@ This node does not work currently. This is why it is not included in the launch 
 The Drone can command the doors to open or close through QGroundControl. Go [here](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/QGroundControl) for more details.
 
 # Opening/Closing Doors Logic
-A complete rewrite of the logical flow for how the base station doors open/close was completed for this year's project. Originally, two analog pins were being used as digital pins to determine when one of each pair of limit switches was being tripped. This was how they determined when the doors were open or closed and when to stop the motor. These two pins no longer work as they did before. We are suspicious that the pins are fried. We had to switch to using a single digital pin because there were no remaining analog pins that worked and this was the last available digital pin that worked. We routed all four limit switches to the same digital pin on the LattePanda (see [LattePanda Page](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/LattePanda-Delta3) for the full pinout of the used pins). This required a change in determining when the doors were open and which direction to set the motor when we wanted to open or close the doors. The following state machine was implemented to open and close the doors: 
+A complete rewrite of the logical flow for how the base station doors open/close was completed for this year's project. Originally, two analog pins were being used as digital pins to determine when one of each pair of limit switches was being tripped. This was how they determined when the doors were open or closed and when to stop the motor. These two pins no longer work as they did before. We are suspicious that the pins are fried. We had to switch to using a single digital pin because there were no remaining analog pins that worked and this was the last available digital pin that worked. We routed all four limit switches to the same digital pin on the LattePanda (see [LattePanda Page](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/LattePanda-Delta3) for the full pinout of the used pins). This required a change in determining when the doors were open and which direction to set the motor when we wanted to open or close the doors. The following state machine was implemented in io_controller.py to open and close the doors: 
 ![doors_SM drawio](https://github.com/user-attachments/assets/41f0307f-7a20-4db1-af34-4bfea6bd38be)
 
 # Determining whether the doors are open or closed
