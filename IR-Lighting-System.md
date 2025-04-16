@@ -15,9 +15,12 @@ Two custom PCBs were printed for the project this year. [Here](/Weber-State-UAV-
 This PCB reads ambient light using a phototransistor seated at the top of the base station lid. It then sends that analog data through an ADC to give us digital data that can be processed over I2C on the LattePanda. It contains a 
 [light_sense.zip](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/IR_System/light_sense.zip)
 <img src="https://github.com/user-attachments/assets/652f3470-51a2-4e79-b38f-00e7c02f7c13" height=500>
+<img src="https://github.com/user-attachments/assets/11123fc0-0eda-4139-9bb6-4e1d4d0ab28f" height=500>
 
 ## PWM Control
 [pwm_ctrl.zip](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/IR_System/pwm_ctrl.zip)\
 <img src="https://github.com/user-attachments/assets/fe396964-43d1-4fff-8fa2-378d48d88afa" height=500>
+<img src="https://github.com/user-attachments/assets/dd4cfd6b-6692-48fc-ad1f-b824c5ecbf3c" height=500>
 
 > **Note:** There was no need for the second ground connection since the two JST 2-pin connectors for PWM and +12V use the same ground, so there is a dangling ground wire that is not connected to anything. 
+
