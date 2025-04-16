@@ -14,7 +14,7 @@ Two custom PCBs were printed for the project this year. [Here](/Weber-State-UAV-
 ## Ambient Light Processing
 This PCB reads ambient light using a phototransistor seated at the top of the base station lid. It then sends that analog data through an ADC to give us digital data that can be processed over I2C on the LattePanda. It contains a 
 [light_sense.zip](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/IR_System/light_sense.zip)
-<img src="https://github.com/user-attachments/assets/652f3470-51a2-4e79-b38f-00e7c02f7c13" width=450>
+<img src="https://github.com/user-attachments/assets/652f3470-51a2-4e79-b38f-00e7c02f7c13" width=400>
 <img src="https://github.com/user-attachments/assets/11123fc0-0eda-4139-9bb6-4e1d4d0ab28f" width=450>
 
 ## PWM Control
