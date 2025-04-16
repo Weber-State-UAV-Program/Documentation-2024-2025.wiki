@@ -14,7 +14,7 @@
 [transform_broadcaster.cpp](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_drone_pkg/src/transform_broadcaster.cpp)\
 [lidar_telemetry.cpp](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_drone_pkg/src/lidar_telemetry.cpp)\
 [battery_publisher.cpp](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_drone_pkg/src/battery_publisher.cpp)\
-(/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_drone_pkg/include/arg_drone_pkg/battery_publisher.hpp)\
+[](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_drone_pkg/include/arg_drone_pkg/battery_publisher.hpp)\
 [door_bridge_local.cpp](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_drone_pkg/src/door_bridge_local.cpp)\
 [door_bridge_non_local.cpp](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_drone_pkg/src/door_bridge_non_local.cpp)\
 [door_open_mode.cpp](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_drone_pkg/src/door_open_mode.cpp)\
