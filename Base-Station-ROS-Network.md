@@ -24,12 +24,10 @@ The LattePanda runs a service on boot that starts the nodes automatically with t
 `cd ARG-Drone-2024-2025/arg_workspace_2024`\
 `ros2 launch arg_basestation_pkg launch.py` 
 
-Note that the service doesn't actually build the package before launching the nodes, so the service will use whatever build is in the build directory. If you need to use the latest changes, you will need to stop the service\ 
->`sudo systemctl stop ros_nodes_startup.service`\
- rebuild the package,\
+Note that the service doesn't actually build the package before launching the nodes, so the service will use whatever build is in the build directory. If you need to use the latest changes, you will need to stop the service 
+>`sudo systemctl stop ros_nodes_startup.service`\rebuild the package,\
 > `colcon build`\
-> `source install/setup.bash`\
- then start the service again\
+> `source install/setup.bash`\then start the service again\
 >`sudo systemctl start ros_nodes_startup.service`
 
 The launch file runs io_controller.py, base_exec.py, and solar_node.py.
