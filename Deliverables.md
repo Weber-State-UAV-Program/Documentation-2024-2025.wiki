@@ -1,7 +1,9 @@
 Given the complexity of this project, the deliverables have been split into three different priority levels. 
 
 I. Threshold Deliverables - Minimum requirements to be met for this project
-II. Objective Deliverables - Additional functionality that is highly prioritized, but not necessarily required. 
+
+II. Objective Deliverables - Additional functionality that is highly prioritized, but not necessarily required.
+ 
 III. Feature Deliverables - Non-Required deliverables that would be highly desirable if achieved. 
 
 
