@@ -19,8 +19,8 @@ This PCB reads ambient light using a phototransistor seated at the top of the ba
 
 ## PWM Control
 [pwm_ctrl.zip](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/IR_System/pwm_ctrl.zip)\
-<img src="https://github.com/user-attachments/assets/fe396964-43d1-4fff-8fa2-378d48d88afa" width=400>
-<img src="https://github.com/user-attachments/assets/dd4cfd6b-6692-48fc-ad1f-b824c5ecbf3c" height=410>
+<img src="https://github.com/user-attachments/assets/fe396964-43d1-4fff-8fa2-378d48d88afa" width=380>
+<img src="https://github.com/user-attachments/assets/dd4cfd6b-6692-48fc-ad1f-b824c5ecbf3c" height=390>
 
 > **Note:** There was no need for the second ground connection since the two JST 2-pin connectors for PWM and +12V use the same ground, so there is a dangling ground wire that is not connected to anything. 
 
