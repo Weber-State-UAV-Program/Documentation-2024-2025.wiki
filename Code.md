@@ -1,5 +1,5 @@
 # ROS Packages
-All our code is built and run using package structures in ROS. There is one for the Base Station (arg_basestation_pkg), the Drone (arg_drone_pkg), and some custom interface messages (arg_interfaces) that are used for both the Drone and Base Station.
+All our code is built and run using package structures in ROS. There is one for the Base Station (arg_basestation_pkg), the Drone (arg_drone_pkg), and some custom interface messages (arg_interfaces) that are used for both the Drone and Base Station. The following sections are links to the files or folders containing the code pertinent to this year's project.
 
 ## arg_basestation_pkg
 [base_exec.py](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_basestation_pkg/arg_basestation_pkg/base_exec.py)\
