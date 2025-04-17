@@ -1,5 +1,6 @@
 # Materials needed for flight testing
 * Base Station and Drone
+* Some means of relocating the base station (a truck or trailer) if you don't want to wheel it to your testing location.
 * Wifi router
 * Some sort of power supply for the Wifi router (needs USB-C port)
 * Ubuntu Laptop (make sure it is charged) capable of running QGroundControl and remoting into both the LattePanda and RaspberryPi if needed
@@ -16,7 +17,9 @@
 # Drone Setup
 1. Plug in the battery to the drone.
 2. Turn on the wifi router and keep it within range of the drone.
-3. 
+3. Start QGroundControl (QGC).
+4. Wait for the RaspberryPi to bootup (about a minute).
+5. 
 
 # Base Station Setup
 The setup is a little more simple for the base station since all it needs to do for the mission is open and close the doors.
