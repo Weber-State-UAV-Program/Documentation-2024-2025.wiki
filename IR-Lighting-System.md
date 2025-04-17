@@ -20,7 +20,6 @@ This PCB reads ambient light using a phototransistor seated at the top of the ba
 ## PWM Control
 [pwm_ctrl.zip](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/IR_System/pwm_ctrl.zip)\
 <img src="https://github.com/user-attachments/assets/fe396964-43d1-4fff-8fa2-378d48d88afa" width=370>
-<img src="https://github.com/user-attachments/assets/dd4cfd6b-6692-48fc-ad1f-b824c5ecbf3c" height=373>
 <img height="373" alt="PWM_Ctrl" src="https://github.com/user-attachments/assets/73952c6f-e9ea-4871-a34b-59b4fc3d695c" />
 
 
