@@ -31,6 +31,7 @@ The circuit on this board is very simple. It consists of an NMOS transistor rate
 <img src="https://github.com/user-attachments/assets/fe396964-43d1-4fff-8fa2-378d48d88afa" width=370>
 <img height="373" alt="PWM_Ctrl" src="https://github.com/user-attachments/assets/73952c6f-e9ea-4871-a34b-59b4fc3d695c" />
 
-
 > **Note:** There was no need for the second ground connection since the two JST 2-pin connectors for PWM and +12V use the same ground, so there is a dangling ground wire that is not connected to anything. 
 
+# Drag Chains
+Because the doors move, and we did not want the wires connected to the outer AprilTags to hang and potentially drag around when the doors were open, we installed drag chains on either side. The drag chains carry the long wiring down and through the base station lid. **INSERT PICTURE OF DRAG CHAINS**
