@@ -11,9 +11,9 @@ This node communicates the door status to the drone and calculates the distance 
 |----------------------------|---------|-------------------|--------------------------------------------------|
 | central_tags_light_level   | int     | 10                | % brightness for inner tags                      |
 | outer_tags_light_level     | int     | 20                | % brightness for outer tags                      |
-| central_tags_visible_height| float   | 3.0               | Height (m) below which IR lights are turned on   |
+| central_tags_visible_height| float   | 3.0               | Height (m) below which IR lights are dimmed for easier visibility  |
 | light_threshold            | int     | 75                | Ambient light threshold (%)                      |
-| XY_distance_threshold      | float   | 20.0              | Drone proximity threshold (meters)               |
+| XY_distance_threshold      | float   | 20.0              | Drone proximity threshold (m) below which IR lights are turned on  |
 | precision_landing_mode     | string  | "CMODE(218365952)"| MAVROS mode name for precision landing           |
 
 
