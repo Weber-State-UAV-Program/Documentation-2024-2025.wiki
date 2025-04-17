@@ -7,6 +7,8 @@ The two outer tags are wired through drag chains that guide the wires down throu
 <img src="https://github.com/user-attachments/assets/8f97970c-2eeb-4da0-86dc-9892f5e80dcd" width=400 height=700>
 <img src="https://github.com/user-attachments/assets/4cb90532-d53b-472c-9d46-0b41f1c432a6" width=400 height=700>
 
+## Drag Chains
+Because the doors move, and we did not want the wires connected to the outer AprilTags to hang and potentially drag around when the doors were open, we installed drag chains on either side. The drag chains carry the long wiring down and through the base station lid.
 
 # PCBs
 Two custom PCBs were printed for the project this year. [Here](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/IR_System.zip) is a zipped file containing the KiCAD files for both of them.
@@ -32,6 +34,3 @@ The circuit on this board is very simple. It consists of an NMOS transistor rate
 <img height="373" alt="PWM_Ctrl" src="https://github.com/user-attachments/assets/73952c6f-e9ea-4871-a34b-59b4fc3d695c" />
 
 > **Note:** There was no need for the second ground connection since the two JST 2-pin connectors for PWM and +12V use the same ground, so there is a dangling ground wire that is not connected to anything. 
-
-# Drag Chains
-Because the doors move, and we did not want the wires connected to the outer AprilTags to hang and potentially drag around when the doors were open, we installed drag chains on either side. The drag chains carry the long wiring down and through the base station lid. **INSERT PICTURE OF DRAG CHAINS**
