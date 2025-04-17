@@ -7,6 +7,21 @@ Three nodes run upon booting up the LattePanda as seen in the RQT graph above. T
 
 ## base_exec
 This node communicates the door status to the drone and calculates the distance from the drone to the base station.
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Parameter Name | Type | Default | Description
+-- | -- | -- | --
+central_tags_light_level | int | 10 | % brightness for inner tags
+outer_tags_light_level | int | 20 | % brightness for outer tags
+central_tags_visible_height | float | 3.0 | Height threshold (m) for IR control logic
+light_threshold | int | 75 | Ambient light threshold (%)
+XY_distance_threshold | float | 20.0 | Distance threshold (m) to determine drone proximity
+precision_landing_mode | string | "CMODE(218365952)" | MAVROS mode used for triggering IR light logic
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 ## io_controller 
 This node controls all the pins on the LattePanda. It contains the state machine that dictates the doors opening and closing, controls the relay pins, and determines when it is too dark outside for the [AprilTags](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/IR-Lighting-System#apriltags) to be seen by the drone camera based on the data from the [Ambient Light Processing PCB](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/IR-Lighting-System#ambient-light-processing).
