@@ -8,7 +8,7 @@ The two outer tags are wired through drag chains that guide the wires down throu
 <img src="https://github.com/user-attachments/assets/4cb90532-d53b-472c-9d46-0b41f1c432a6" width=400 height=700>
 
 ## Drag Chains
-Because the doors move, and we did not want the wires connected to the outer AprilTags to hang and potentially drag around when the doors were open, we installed drag chains on either side. The drag chains carry the long wiring down and through the base station lid.
+Because the doors move, and we did not want the wires connected to the outer AprilTags to hang and potentially drag around when the doors were open, we installed drag chains on either side. The drag chains carry the long wiring down and through the base station lid. They follow the movement of the doors as they open and close and do not interfere with anything.
 
 # PCBs
 Two custom PCBs were printed for the project this year. [Here](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/IR_System.zip) is a zipped file containing the KiCAD files for both of them.
