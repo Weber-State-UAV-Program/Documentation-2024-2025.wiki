@@ -57,9 +57,18 @@ relay_control | std_msgs/String | Controls relay banks by string command
 to_ir_control | std_msgs/UInt8 | Controls IR system (implementation TBD)
 
 ### Subscribers
+Topic | Type | Purpose
+-- | -- | --
+/door_status | DoorStatus | Publishes current door state (OPEN/CLOSED)
+from_ir_control | std_msgs/Float32 | Publishes processed light intensity from IR sensor
 
 ### Timers
- 
+Timer | Interval | Callback
+-- | -- | --
+door_status_timer | 0.1s | Publishes door status
+motor_timer | 0.01s | Manages motor state transitions (IDLE, OPENING, CLOSING)
+ir_timer | 1s | Reads from IR sensor and publishes data
+
 ## solar_node
 This node spits out a bunch of information from the solar charge controller inside the base station. It will not work unless the RS232 cable is connected to both the LattePanda and the charge controller. No data will display from the node if the solar panel is not connected to the corresponding connectors on the base station.
 
