@@ -15,7 +15,7 @@ Two custom PCBs were printed for the project this year. [Here](/Weber-State-UAV-
 This PCB reads ambient light using a phototransistor seated at the top of the base station lid. It then sends that analog data through an ADC to give us digital data that can be processed over I2C on the LattePanda. There is also a 1kHz low-pass filter that the analog data goes through before entering the ADC in order to reduce potential noise from the long connection leading down from the phototransistor to the PCB. The 4.7k Ohm resistors act as pull-up resistors for the Alert, SDA, and SCL signals on the ADC. The two shunt capacitors are to block out noise in from the input voltage.
 [light_sense.zip](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/IR_System/light_sense.zip)\
 <img src="https://github.com/user-attachments/assets/652f3470-51a2-4e79-b38f-00e7c02f7c13" width=300 height=350>
-<img width="585" height="350" alt="Light_Sensing_Schematic" src="https://github.com/user-attachments/assets/b88e6f78-2a9c-434a-b5b5-160db416fdb4" />
+<img width="590" height="350" alt="Light_Sensing_Schematic" src="https://github.com/user-attachments/assets/b88e6f78-2a9c-434a-b5b5-160db416fdb4" />
 
 ## PWM Control
 [pwm_ctrl.zip](/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/IR_System/pwm_ctrl.zip)\
