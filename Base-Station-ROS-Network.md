@@ -7,6 +7,9 @@ Three nodes run upon booting up the LattePanda as seen in the RQT graph above. T
 
 ## base_exec
 This node communicates the door status to the drone and calculates the distance from the drone to the base station.
+
+### Parameters
+These are the parameters that are defined in the parameters.yaml file in the code listing for [arg_basestation_pkg](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Code#arg_basestation_pkg).
 | Parameter Name              | Type    | Default Value     | Description                                      |
 |----------------------------|---------|-------------------|--------------------------------------------------|
 | central_tags_light_level   | int     | 10                | % brightness for inner tags                      |
@@ -16,9 +19,46 @@ This node communicates the door status to the drone and calculates the distance 
 | XY_distance_threshold      | float   | 20.0              | Drone proximity threshold (m) below which IR lights are turned on  |
 | precision_landing_mode     | string  | "CMODE(218365952)"| MAVROS mode name for custom precision landing           |
 
+### Publishers
+| Topic Name               | Message Type             | Description                                 |
+|--------------------------|--------------------------|---------------------------------------------|
+| relay_control            | std_msgs/Bool            | Relay control signal                        |
+| to_ir_control            | std_msgs/UInt8           | PWM percentage to IR controller             |
+| /base_exec/heartbeat     | std_msgs/Bool            | Heartbeat signal to drone                   |
+| /door_cmd                | custom_msgs/DoorCmd      | Door command to I/O controller              |
+| /base_exec/door_status   | custom_msgs/DoorStatus   | Door status published to drone              |
+
+### Subscribers
+| Topic Name                   | Message Type               | Description                                      |
+|------------------------------|----------------------------|--------------------------------------------------|
+| /base_exec/door_cmd          | custom_msgs/DoorCmd        | Command from drone to control door              |
+| /door_status                 | custom_msgs/DoorStatus     | Door status from I/O controller                 |
+| solar_to_baseExec            | custom_msgs/SolarInfo      | Solar panel telemetry (V, A, W)                 |
+| /mavros/state                | mavros_msgs/State          | Drone state (armed, flight mode)                |
+| from_ir_control              | std_msgs/Float32           | Ambient light level from IR control node        |
+| /mavros/home_position/home  | mavros_msgs/HomePosition   | Drone’s home pose                               |
+| /mavros/local_position/pose | geometry_msgs/PoseStamped  | Current local position of drone                 |
+
+### Timers
+| Timer Name        | Interval     | Purpose                                         |
+|-------------------|--------------|-------------------------------------------------|
+| heartbeat_timer   | 1.0 sec      | Sends periodic heartbeat signal                 |
+| test_timer        | 1.0 sec      | Test logic for IR/door control (optional)       |
+
 
 ## io_controller 
 This node controls all the pins on the LattePanda. It contains the state machine that dictates the doors opening and closing, controls the relay pins, and determines when it is too dark outside for the [AprilTags](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/IR-Lighting-System#apriltags) to be seen by the drone camera based on the data from the [Ambient Light Processing PCB](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/IR-Lighting-System#ambient-light-processing).
+
+### Publishers
+Topic | Type | Purpose
+-- | -- | --
+/door_cmd | DoorCmd | Receives command to open or close doors
+relay_control | std_msgs/String | Controls relay banks by string command
+to_ir_control | std_msgs/UInt8 | Controls IR system (implementation TBD)
+
+### Subscribers
+
+### Timers
  
 ## solar_node
 This node spits out a bunch of information from the solar charge controller inside the base station. It will not work unless the RS232 cable is connected to both the LattePanda and the charge controller. No data will display from the node if the solar panel is not connected to the corresponding connectors on the base station.
