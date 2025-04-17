@@ -72,6 +72,16 @@ ir_timer | 1s | Reads from IR sensor and publishes data
 ## solar_node
 This node spits out a bunch of information from the solar charge controller inside the base station. It will not work unless the RS232 cable is connected to both the LattePanda and the charge controller. No data will display from the node if the solar panel is not connected to the corresponding connectors on the base station.
 
+### Publishers
+Topic | Type | Purpose
+-- | -- | --
+solar_to_baseExec | SolarInfo | Publishes solar system status including battery, PV, temperature, load, etc.
+
+### Timers
+Timer | Interval | Callback
+-- | -- | --
+solar_timer | 60 seconds | timer_callback() — Reads from RS232 and publishes SolarInfo
+
 ## basestation_adc_node
 This node does not work currently. It requires a raspberrypi inside the base station. We did not have an extra and since this node was not pertinent to our continuation project, we did not bother buying a new raspberrypi. For this reason, it is not included in the launch file we are using.
 
