@@ -1,6 +1,6 @@
 # System Overview
 
-![DroneROS (1)](https://github.com/user-attachments/assets/e6eed109-5385-4776-a152-0c27e8859ea4)
+![image](https://github.com/user-attachments/assets/a2277ac0-6991-43ca-a70b-0d63aff6ae2f)
 
 As the diagram illustrates, the system uses a Cube Pilot Orange Cube as the flight controller (FC). The FC handles low level control and stabilization of the drone as well as directly interfacing with some of the drones peripheral sensors. 
 
