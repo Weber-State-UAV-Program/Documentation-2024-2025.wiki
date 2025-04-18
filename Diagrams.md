@@ -1,6 +1,6 @@
 # System Overview
 
-![image](https://github.com/user-attachments/assets/a2277ac0-6991-43ca-a70b-0d63aff6ae2f)
+![image](https://github.com/user-attachments/assets/1581869a-da74-4b44-b805-244e2c7ce2f6)
 
 As the diagram illustrates, the system uses a Cube Pilot Orange Cube as the flight controller (FC). The FC handles low level control and stabilization of the drone as well as directly interfacing with some of the drones peripheral sensors. 
 
