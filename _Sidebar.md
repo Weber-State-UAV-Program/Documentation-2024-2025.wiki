@@ -27,7 +27,7 @@
 * [Executive Mode Executor]()
 * [AprilTags]()
 * [Camera Calibration]()
-* [QGroundControl]()
+* [QGroundControl](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/QGroundControl)
 * [Base Station ROS Network](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Base-Station-ROS-Network)
 
 ## Testing
