@@ -3,7 +3,7 @@
 * [Deliverables](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Deliverables)
 * [Diagrams]()
 * [Peripherals & Pinouts]()
-* [User Guide]()
+* [User Guide](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/User-Guide)
 * [Demo]()
 
 ## Installation/Dependencies
