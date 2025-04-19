@@ -88,7 +88,7 @@ This node does not work currently. It requires a raspberrypi inside the base sta
 ## Starting the ROS Nodes
 
 ### Startup Service
-The LattePanda runs a service on boot that starts the nodes automatically with the following terminal conmands:\
+The LattePanda runs a service on boot that starts the nodes automatically with the following terminal conmands:
 ```bash
 cd ARG-Drone-2024-2025/arg_workspace_2024
 ros2 launch arg_basestation_pkg launch.py
@@ -109,7 +109,7 @@ The service is located in the following folder: `/etc/systemd/system/ros_nodes_s
 > **INFO:**  There is no way to view the logs of the individual nodes running while running the service. If you want to see the logs live in the terminal, you need to stop the service and run the nodes manually.
 
 ### Manually Running Nodes
- You can manually run all three nodes by running the launch file in /ARG-Drone-2024-2025/arg_workspace_2024:\
+ You can manually run all three nodes by running the launch file in /ARG-Drone-2024-2025/arg_workspace_2024:
 ```bash
 ros2 launch arg_basestation_pkg launch.py
 ```
