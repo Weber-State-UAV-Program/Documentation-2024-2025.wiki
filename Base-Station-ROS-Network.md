@@ -93,10 +93,10 @@ The LattePanda runs a service on boot that starts the nodes automatically with t
 `ros2 launch arg_basestation_pkg launch.py` 
 
 Note that the service doesn't actually build the package before launching the nodes, so the service will use whatever build is in the build directory. If you need to use the latest changes, you will need to stop the service, rebuild the package, then start the service again:
-<pre> sudo systemctl stop ros_nodes_startup.service
+<pre> ```sudo systemctl stop ros_nodes_startup.service
  colcon build
  source install/setup.bash
- sudo systemctl start ros_nodes_startup.service
+ sudo systemctl start ros_nodes_startup.service```
 </pre>
 
 <pre> ```bash cd ~/ros2_ws colcon build source install/setup.bash ros2 launch my_package my_launch.py ``` </pre>
