@@ -39,4 +39,5 @@
 * [Flight Videos](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Flight-Videos)
 * [Poster](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Poster)
 * [Code](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Code)
+* [Costs]()
 * [2023-2024](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/2023‐2024)
