@@ -2,7 +2,7 @@
 * Base Station and Drone
 * Some means of relocating the base station (a truck or trailer) if you don't want to wheel it to your testing location.
 * Wifi router
-* Some sort of power supply for the Wifi router (needs USB-C port)
+* Power supply for the Wifi router (needs USB-C port)
 * Ubuntu Laptop (make sure it is charged) capable of running QGroundControl and remoting into both the LattePanda and RaspberryPi if needed
 * Digital Multimeter
 * Extra propellers and wrenches kit
