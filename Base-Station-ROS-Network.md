@@ -100,7 +100,9 @@ source install/setup.bash
 sudo systemctl start ros_nodes_startup.service
 ```
 
-<pre> ```bash cd ~/ros2_ws colcon build source install/setup.bash ros2 launch my_package my_launch.py ``` </pre>
+<pre> ```bash 
+cd ~/ros2_ws colcon build source install/setup.bash ros2 launch my_package my_launch.py 
+``` </pre>
 
 The launch file runs io_controller.py, base_exec.py, and solar_node.py.
 
