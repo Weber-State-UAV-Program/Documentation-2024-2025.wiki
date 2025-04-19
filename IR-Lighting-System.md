@@ -7,6 +7,7 @@ The two outer tags are wired through drag chains that guide the wires down throu
 <img src="https://github.com/user-attachments/assets/8f97970c-2eeb-4da0-86dc-9892f5e80dcd" width=400 height=700>
 <img src="https://github.com/user-attachments/assets/4cb90532-d53b-472c-9d46-0b41f1c432a6" width=400 height=700>\
 **Add image of wiring for ambient light processing PCB and LattePanda**
+> **Note:** For more information about the specific pinouts on the LattePanda, see the [LattePanda Delta3](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/LattePanda-Delta3) page.
 
 ## Drag Chains
 Because the doors move, and we did not want the wires connected to the outer AprilTags to hang and potentially drag around when the doors were open, we installed drag chains on either side. The drag chains carry the long wiring down and through the base station lid. They follow the movement of the doors as they open and close and do not interfere with anything.
