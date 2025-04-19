@@ -89,8 +89,10 @@ This node does not work currently. It requires a raspberrypi inside the base sta
 
 ### Startup Service
 The LattePanda runs a service on boot that starts the nodes automatically with the following terminal conmands:\
-`cd ARG-Drone-2024-2025/arg_workspace_2024`\
-`ros2 launch arg_basestation_pkg launch.py` 
+```bash
+cd ARG-Drone-2024-2025/arg_workspace_2024
+ros2 launch arg_basestation_pkg launch.py
+```
 
 Note that the service doesn't actually build the package before launching the nodes, so the service will use whatever build is in the build directory. If you need to use the latest changes, you will need to stop the service, rebuild the package, then start the service again:
 ```bash
@@ -100,10 +102,6 @@ source install/setup.bash
 sudo systemctl start ros_nodes_startup.service
 ```
 
-<pre> ```bash 
-cd ~/ros2_ws colcon build source install/setup.bash ros2 launch my_package my_launch.py 
-``` </pre>
-
 The launch file runs io_controller.py, base_exec.py, and solar_node.py.
 
 The service is located in the following folder: `/etc/systemd/system/ros_nodes_startup.service`
@@ -112,7 +110,9 @@ The service is located in the following folder: `/etc/systemd/system/ros_nodes_s
 
 ### Manually Running Nodes
  You can manually run all three nodes by running the launch file in /ARG-Drone-2024-2025/arg_workspace_2024:\
-> `ros2 launch arg_basestation_pkg launch.py`
+```bash
+ros2 launch arg_basestation_pkg launch.py
+```
 
 # Opening and closing the doors
 ## From the Base Station
