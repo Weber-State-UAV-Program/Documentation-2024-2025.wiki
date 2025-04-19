@@ -1,7 +1,7 @@
 ## Overview
 * [Project Intro](/Weber-State-UAV-Program/Documentation-2024-2025/wiki)
 * [Deliverables](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Deliverables)
-* [Diagrams]()
+* [Diagrams](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Diagrams)
 * [Peripherals & Pinouts]()
 * [User Guide](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/User-Guide)
 * [Demo]()
