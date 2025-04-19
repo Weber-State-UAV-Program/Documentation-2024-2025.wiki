@@ -11,9 +11,10 @@
 * RC Transmitter
 
 # Location and equipment placement
-1. Find a location that is relatively open and free of traffic (we used the Rugby Field).
-2. Place the base station somewhere flat and within 10 meters of the computer used for running the mission.
-3. Make sure the drone is oriented properly inside the base station and that the base station doors are closed.
+1. Make sure the base station battery is charged (at least 12.6V)
+2. Find a location that is relatively open and free of traffic (we used the Rugby Field).
+3. Place the base station somewhere flat and within 10 meters of the computer used for running the mission.
+4. Make sure the drone is oriented properly inside the base station and that the base station doors are closed.
 
 # Drone Setup
 1. Plug in the battery to the drone.
