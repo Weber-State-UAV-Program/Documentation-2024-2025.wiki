@@ -1,4 +1,4 @@
-# System Overview
+# System Overview Diagram
 
 ![image](https://github.com/user-attachments/assets/1581869a-da74-4b44-b805-244e2c7ce2f6)
 
