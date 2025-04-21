@@ -11,3 +11,5 @@ Communication and control from the base station to the drone is done entirely us
 # Executive Mode Executor FSM Diagram
 
 ![image](https://github.com/user-attachments/assets/27373ba8-b4c4-47f2-81e8-97135f588774)
+
+This FSM diagram illustrates the programmed behavior of the drone as dictated by the Executive Mode Executor. 
