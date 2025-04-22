@@ -9,8 +9,7 @@ This guide explains how to set up a Raspberry Pi 4B with Ubuntu Server 22.04, di
 - Raspberry Pi 4B
 - microSD card (16GB+ recommended)
 - microSD card reader
-- Ubuntu Server 22.04 image for Raspberry Pi:  
-  👉 [https://ubuntu.com/download/raspberry-pi](https://ubuntu.com/download/raspberry-pi)
+- Ubuntu Server 22.04 image for Raspberry Pi: [https://ubuntu.com/download/raspberry-pi](https://ubuntu.com/download/raspberry-pi)
 - Power supply, and optionally monitor/keyboard (for headless setup, not needed)
 - Ethernet cable or Wi-Fi access
 
