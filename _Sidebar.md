@@ -7,7 +7,7 @@
 
 ## Installation/Dependencies
 * [Raspberry Pi 4 Setup](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Raspberry-Pi-Setup)
-* [ROS2 Installation]()
+* [ROS2 Installation](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/ROS2-Humble-Installation)
 * [Other dependencies]()
 * [Development Environment Setup]()
 
