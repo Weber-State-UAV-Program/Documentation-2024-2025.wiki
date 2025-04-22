@@ -12,7 +12,7 @@ Communication and control from the base station to the drone is done entirely us
 
 ![image](https://github.com/user-attachments/assets/27373ba8-b4c4-47f2-81e8-97135f588774)
 
-This FSM diagram illustrates the programmed behavior of the drone as dictated by the Executive Mode Executor. 
+This FSM diagram illustrates the programmed behavior of the drone as dictated by the Executive Mode Executor, implemented in [mode_executor.cpp](https://github.com/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_drone_pkg/src/mode_executor.cpp). 
 
 # Frame Transforms 
 
