@@ -37,11 +37,26 @@ This guide explains how to set up a Raspberry Pi 4B with Ubuntu Server 22.04, di
 Find the Pi’s IP address:
 
 - Check your router’s connected devices
-- Or scan your network using `nmap`:
-  ```bash
-  nmap -sn 192.168.1.0/24
-  ```
-
-
+- Find the IP address of the Raspberry Pi (e.g. 192.168.8.174)
 
 ## SSH into the Raspberry Pi
+
+```bash
+   ssh argdrone@192.168.8.14
+```
+## Disable Bluetooth Overlay & Enable UARTs
+
+```bash
+   sudo nano /boot/firmware/config.txt
+```
+At the bottom of the file, add the following lines. 
+
+```
+   enable_uart=1
+   dtoverlay=disable-bt
+   dtoverlay=uart5
+```
+
+
+
+
