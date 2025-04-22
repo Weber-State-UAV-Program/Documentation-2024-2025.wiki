@@ -20,3 +20,8 @@ This FSM diagram illustrates the programmed behavior of the drone as dictated by
 
 This diagram illustrates the different coordinate frames that are tracked within the system. 
 
+# Landing Node Flow Diagram
+
+![LandingSimplified drawio](https://github.com/user-attachments/assets/1c49cb36-cc32-4561-9b8b-0fcd14c3c1b1)
+
+This diagram shows the flow of logic as implemented in [precision_land.cpp](https://github.com/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_drone_pkg/src/precision_land.cpp)
