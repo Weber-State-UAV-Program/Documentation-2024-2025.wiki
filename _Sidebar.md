@@ -6,7 +6,7 @@
 * [Demo]()
 
 ## Installation/Dependencies
-* [Raspberry Pi 4 Setup]()
+* [Raspberry Pi 4 Setup](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Raspberry-Pi-Setup)
 * [ROS2 Installation]()
 * [Other dependencies]()
 * [Development Environment Setup]()
