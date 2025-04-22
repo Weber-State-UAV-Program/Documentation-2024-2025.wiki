@@ -57,6 +57,21 @@ At the bottom of the file, add the following lines.
    dtoverlay=uart5
 ```
 
+## Verify UART
+
+Ensure that the UART has been enabled properly by running:
+```bash
+   ls -l /dev/serial*
+```
+
+## Current PI Configuration
+
+The above steps were used to set up the companion computer on the drone with the following configuration 
+
+* Hostname: arg-drone-pi
+* Username: argdrone
+* Password: argdrone
+* IP Address (on base-station network, subject to change) : 192.168.8.174
 
 
 
