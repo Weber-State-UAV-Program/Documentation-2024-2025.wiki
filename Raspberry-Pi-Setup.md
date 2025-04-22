@@ -1,6 +1,4 @@
-The companion computer used for this project is a Raspberry Pi Model 4B. It is running Ubuntu 22.04 Server. Setup of the operating system is as follows. # 🛠️ Raspberry Pi 4B Setup with Ubuntu Server 22.04
-
-This guide explains how to set up a Raspberry Pi 4B with Ubuntu Server 22.04, disable the Bluetooth overlay, enable UART, and connect via SSH.
+The companion computer used for this project is a Raspberry Pi Model 4B. It is running Ubuntu 22.04 Server. Setup of the operating system is as follows. 
 
 ---
 
