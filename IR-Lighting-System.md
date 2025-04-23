@@ -4,9 +4,9 @@ The base station hosts 4 IR backlit AprilTags. The tags were made using 3D-print
 
 ## Wiring
 The two outer tags are wired through drag chains that guide the wires down through the base station, connect to the central tags' wiring, and plug into the PWM Control board. There is an XT60 connector on either end of the base station that can be unplugged to disconnect power to the outer AprilTags. If the doors need to be manually opened all the way, these XT60 connectors MUST be unplugged. Additionally, there are two JST 2-Pin connectors under the base station lid that can be disconnected if the plexiglass sheet hosting the two inner AprilTags needs to be moved.\
-<img src="https://github.com/user-attachments/assets/8f97970c-2eeb-4da0-86dc-9892f5e80dcd" width=280 height=550>
-<img src="https://github.com/user-attachments/assets/4cb90532-d53b-472c-9d46-0b41f1c432a6" width=280 height=550>
-<img src="https://github.com/user-attachments/assets/51e94daf-bdb0-4918-9bb4-4ea09ce200b6" width=280 height=550>
+<img src="https://github.com/user-attachments/assets/8f97970c-2eeb-4da0-86dc-9892f5e80dcd" width=290 height=550>
+<img src="https://github.com/user-attachments/assets/4cb90532-d53b-472c-9d46-0b41f1c432a6" width=290 height=550>
+<img src="https://github.com/user-attachments/assets/51e94daf-bdb0-4918-9bb4-4ea09ce200b6" width=290 height=550>
 
 **Add image of wiring for ambient light processing PCB and LattePanda**
 > **Note:** For more information about the specific pinouts on the LattePanda, see the [LattePanda Delta3](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/LattePanda-Delta3) page.
