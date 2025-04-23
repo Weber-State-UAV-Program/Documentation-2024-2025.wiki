@@ -41,6 +41,29 @@ make px4_sitl
 ```
 The process should complete without errors. 
 
+# Installing Python Dependencies
 
+The following python dependencies are required before you can run ROS2 with PX4, install them with
+
+```bash
+pip install --user -U empy==3.3.4 pyros-genmsg setuptools
+```
+
+# Install the Micro XRCE-DDS Agent 
+
+The Micro XRCE-DDS Agent must also be installed on the development machine to facilitate communcation between PX4 and ROS2. On the drone this is done via UART, however within the development environment, since both the PX4 flight stack and the ROS2 network are running on the same machine, it is done over UDP port 8888. 
+
+Install the Agent with 
+
+```bash
+git clone -b v2.4.2 https://github.com/eProsima/Micro-XRCE-DDS-Agent.git
+cd Micro-XRCE-DDS-Agent
+mkdir build
+cd build
+cmake ..
+make
+sudo make install
+sudo ldconfig /usr/local/lib/
+```
 
 
