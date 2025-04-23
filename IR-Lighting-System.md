@@ -8,7 +8,6 @@ The two outer tags are wired through drag chains that guide the wires down throu
 <img src="https://github.com/user-attachments/assets/4cb90532-d53b-472c-9d46-0b41f1c432a6" width=290 height=550>
 <img src="https://github.com/user-attachments/assets/51e94daf-bdb0-4918-9bb4-4ea09ce200b6" width=290 height=550>
 
-**Add image of wiring for ambient light processing PCB and LattePanda**
 > **Note:** For more information about the specific pinouts on the LattePanda, see the [LattePanda Delta3](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/LattePanda-Delta3) page.
 
 ## Drag Chains
