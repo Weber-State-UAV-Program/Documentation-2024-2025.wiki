@@ -139,3 +139,11 @@ List of Models
 |rangefinder|A model of a single beam lidar rangefinder|
 |vinyl_target|A model of our vinyl landing target with four AprilTags of varying sizes|
 |x500_mono_cam_down_lidar|A model of the x500 drone with a downward facing camera and downward facing lidar rangefinder|
+
+List of Models
+
+|World|Description|
+|-----|-----------|
+|apriltag|Simple flat world with the basestation model|
+|apriltag_simple|Simple flat world with the vinyl landing target model|
+
