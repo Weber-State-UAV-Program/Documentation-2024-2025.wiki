@@ -2,9 +2,9 @@ This page covers how to install additional dependencies on the drone companion c
 
 # Dependencies
 --- 
-* MAVSDK
-* uXRCE-DDS Agent
-* OpenCV
+* MAVSDK (v3.0.0)
+* uXRCE-DDS Agent (v2.4.2)
+* OpenCV (v4.5.4)
 
 ## MAVSDK Installation
 
