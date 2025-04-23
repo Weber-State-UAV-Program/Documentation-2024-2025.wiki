@@ -128,6 +128,14 @@ Copy all of the model folders from the ARG-Drone project repository located at `
 
 Copy all of the worlds from the ARG-Drone project repsitory located at `ARG-Drone-2024-2025/arg_workspace_2024/Simulation/worlds` to the PX4/Gazebo simulation worlds folder located at `PX4-Autopilot/Tools/simulation/gz/worlds`
 
-|Model | Description|
-|------|-----------|
-|
+List of Models 
+
+|Model|Description|
+|-----|-----------|
+|apriltag-0|A model of an April Tag with ID 0. Used in the base station model|
+|apriltag-1|A model of the left side base station door with an April Tag of ID 1. Used in the base station model|
+|apriltag-2|A model of the right side base station door with an April Tag of ID 2. Used in the base station model|
+|basestation|A model of the base station with three total AprilTags|
+|rangefinder|A model of a single beam lidar rangefinder|
+|vinyl_target|A model of our vinyl landing target with four AprilTags of varying sizes|
+|x500_mono_cam_down_lidar|A model of the x500 drone with a downward facing camera and downward facing lidar rangefinder|
