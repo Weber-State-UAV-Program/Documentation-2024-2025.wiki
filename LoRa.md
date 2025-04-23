@@ -5,7 +5,8 @@ For more specific information on using the mLRS firmware with the SeeedStudio Lo
 
 ## Hardware Changes
 
-In order to facilitate mLRS using the current hardware on the drone we had to re-map the UART connections used by the mLRS firmware. Information on re-mapping UARTs can be found [here](https://github.com/olliw42/mLRS-docu/blob/main/docs/CUSTOM_BOARDS_TARGETS.md) and instructions for building mLRS from source can be found [here] (https://github.com/olliw42/mLRS-docu/blob/main/docs/STM32_DEVELOPMENT.md) The new UART connection is as follows. 
+In order to facilitate mLRS using the current hardware on the drone we had to re-map the UART connections used by the mLRS firmware. Information on re-mapping UARTs can be found [here](https://github.com/olliw42/mLRS-docu/blob/main/docs/CUSTOM_BOARDS_TARGETS.md) and instructions for building mLRS from source can be found [here](https://github.com/olliw42/mLRS-docu/blob/main/docs/STM32_DEVELOPMENT.md) The new UART connection is as follows. 
+
 ![image](https://github.com/user-attachments/assets/1623316e-fd4a-4765-b3e6-688119b066e9)
 
 |Pin|Purpose|
