@@ -103,3 +103,29 @@ Source the setup files before attempting to build the rest of the packages
 source install/setup.bash
 ```
 
+## Simulation Models Setup
+
+When in installing the PX4-Autopilot software, gazebo, and all modules necessary for simulation are installed as well. This can be verified by navigating to the PX4-Autopilot directory and running the following command. 
+
+```bash
+make px4_sitl gz_x500
+``` 
+
+This should pull up gazebo, with PX4 running and connected to the simulation environment as indicated by the "ready for takeoff" message in the terminal
+
+![image](https://github.com/user-attachments/assets/3a2459a1-0ca0-4a2e-a399-1b1ce8739165)
+![image](https://github.com/user-attachments/assets/26bdd608-f2ed-4a19-8036-33499ea65d17)
+
+If gazebo pulls up with the x500 multi-copter model, then the simulation environment is configured properly. 
+
+>**INFO** More information on PX4 Software-In-The-Loop simulation can be found [here](https://docs.px4.io/main/en/simulation/#sitl-simulation-environment)
+
+It is now necessary to clone the models & world used for testing of the precision landing system into the gazebo environment. 
+
+Copy all of the model folders from the ARG-Drone project repository located at `ARG-Drone-2024-2025/arg_workspace_2024/Simulation/models` to the PX4/Gazebo simulation models folder located at `PX4-Autopilot/Tools/simulation/gz/models`
+
+Copy all of the worlds from the ARG-Drone project repsitory located at `ARG-Drone-2024-2025/arg_workspace_2024/Simulation/worlds` to the PX4/Gazebo simulation worlds folder located at `PX4-Autopilot/Tools/simulation/gz/worlds`
+
+|Model | Description|
+|------|-----------|
+|
