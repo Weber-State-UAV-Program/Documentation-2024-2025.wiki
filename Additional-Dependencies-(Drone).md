@@ -5,6 +5,7 @@ This page covers how to install additional dependencies on the drone companion c
 * MAVSDK (v3.0.0)
 * uXRCE-DDS Agent (v2.4.2)
 * OpenCV (v4.5.4)
+* apriltag_msgs
 
 ## MAVSDK Installation
 
@@ -87,3 +88,11 @@ cmake --build .
 pkg-config --modversion opencv4
 ```
 Ensure that a version >= 4.5 is displayed. 
+
+## apriltag_msgs Installation
+
+If ROS2 has not already been installed, be sure to install it with the instructions [here](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/ROS2-Humble-Installation). Then install the apriltag_msgs package using 
+
+```bash
+sudo apt install ros-humble-apriltag-msgs
+```
