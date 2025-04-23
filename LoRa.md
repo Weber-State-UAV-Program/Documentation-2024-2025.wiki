@@ -3,3 +3,27 @@ This project initially made use of the AT Command firmware that comes flashed on
 
 For more specific information on using the mLRS firmware with the SeeedStudio LoRa-E5-HF chip see the documentation [here](https://github.com/olliw42/mLRS-docu/blob/main/docs/SEEEDSTUDIO_WIO_E5.md). This documentation discusses using the Wio-E5 development board, which is a lightweight development board for the LoRa-E5-HF chip, however it is applicable to the daughter board on the Base Station as well. 
 
+## Hardware Changes
+
+In order to facilitate mLRS using the current hardware on the drone we had to re-map the UART connections used by the mLRS firmware. Information on re-mapping UARTs can be found [here](https://github.com/olliw42/mLRS-docu/blob/main/docs/CUSTOM_BOARDS_TARGETS.md) and instructions for building mLRS from source can be found [here] (https://github.com/olliw42/mLRS-docu/blob/main/docs/STM32_DEVELOPMENT.md) The new UART connection is as follows. 
+![image](https://github.com/user-attachments/assets/1623316e-fd4a-4765-b3e6-688119b066e9)
+
+|Pin|Purpose|
+|---|-------|
+|PB7| RX|
+|PB6| TX|
+
+This is the serial connection used to facilitate the MAVLink connection between the FC and the LoRa chip on the drone. 
+
+## Base Station LoRa
+
+The UARTs on the Base Station Lora were not re-mapped. The serial MAVLink data comes from the following UART Pins. 
+
+|Pin|Purpose|
+|---|-------|
+|PA3| RX|
+|PA2| TX|
+
+![IMG_2196](https://github.com/user-attachments/assets/bbf9fec2-944c-41b0-8faf-bd0b8fa1abed)
+
+On the Base Station side, we take that MAVLink stream coming from the mLRS LoRa device, and use an ESP32 to broadcast it over UDP to the Base Station Network. Information about this can be found [here](https://github.com/olliw42/mLRS-docu/blob/main/docs/WIRELESS_BRIDGE.md). The ESP32 sketch configured for used with the Base Station Wifi network can be found [here] (https://github.com/Weber-State-UAV-Program/ARG-Drone-2024-2025/tree/main/ESP32%20Sketch/mlrs-wireless-bridge)
