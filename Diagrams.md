@@ -31,3 +31,13 @@ This diagram illustrates the coordinate frames and how they relate to each other
 ![LandingSimplified drawio](https://github.com/user-attachments/assets/1c49cb36-cc32-4561-9b8b-0fcd14c3c1b1)
 
 This diagram shows the flow of logic as implemented in [precision_land.cpp](https://github.com/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_drone_pkg/src/precision_land.cpp)
+
+# IR Illumination Flow Diagram
+![LattePanda_IR_SM drawio](https://github.com/user-attachments/assets/86fdc7f9-df87-4822-9bf2-2888e5293a6d)
+
+This diagram illustrates what conditions need to be met to control the PWM value sent to the AprilTags from the base station.
+
+# Base Station Doors State Machine
+![doors_SM drawio](https://github.com/user-attachments/assets/b742a786-c64c-44cf-b564-8a3e9c5bad5e)
+
+This diagram represents the state machine logic used to open and close the doors of the base station. More details can be found [here]()
