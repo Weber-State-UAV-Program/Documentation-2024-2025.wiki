@@ -24,9 +24,9 @@ The UARTs on the Base Station Lora were not re-mapped. The serial MAVLink data c
 |---|-------|
 |PA3| RX|
 |PA2| TX|
-
+<img width="930" alt="basestation_lora" src="https://github.com/user-attachments/assets/d8a8fff2-65b0-4073-8b35-296fee4ca8a7" />
 ![IMG_2196](https://github.com/user-attachments/assets/bbf9fec2-944c-41b0-8faf-bd0b8fa1abed)
-<img width="930" alt="image" src="https://github.com/user-attachments/assets/ba4cb5ed-a36a-484a-9259-8cfa5a48eead" />
+
 
 
 On the Base Station side, we take that MAVLink stream coming from the mLRS LoRa device, and use an ESP32 to broadcast it over UDP to the Base Station Network. Information about this can be found [here](https://github.com/olliw42/mLRS-docu/blob/main/docs/WIRELESS_BRIDGE.md). The ESP32 sketch configured for used with the Base Station Wifi network can be found [here](https://github.com/Weber-State-UAV-Program/ARG-Drone-2024-2025/tree/main/ESP32%20Sketch/mlrs-wireless-bridge)
