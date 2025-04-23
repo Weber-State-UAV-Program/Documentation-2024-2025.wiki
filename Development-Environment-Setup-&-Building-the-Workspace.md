@@ -103,7 +103,7 @@ Source the setup files before attempting to build the rest of the packages
 source install/setup.bash
 ```
 
-## Simulation Models Setup
+## Simulation Setup
 
 When in installing the PX4-Autopilot software, gazebo, and all modules necessary for simulation are installed as well. This can be verified by navigating to the PX4-Autopilot directory and running the following command. 
 
@@ -119,6 +119,8 @@ This should pull up gazebo, with PX4 running and connected to the simulation env
 If gazebo pulls up with the x500 multi-copter model, then the simulation environment is configured properly. 
 
 >**INFO** More information on PX4 Software-In-The-Loop simulation can be found [here](https://docs.px4.io/main/en/simulation/#sitl-simulation-environment)
+
+## Models
 
 It is now necessary to clone the models & world used for testing of the precision landing system into the gazebo environment. 
 
