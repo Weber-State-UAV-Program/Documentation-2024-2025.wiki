@@ -35,7 +35,7 @@ This diagram shows the flow of logic as implemented in [precision_land.cpp](http
 # IR Illumination Flow Diagram
 ![LattePanda_IR_SM drawio](https://github.com/user-attachments/assets/86fdc7f9-df87-4822-9bf2-2888e5293a6d)
 
-This diagram illustrates what conditions need to be met to control the PWM value sent to the AprilTags from the base station.
+This diagram illustrates what conditions need to be met to control the PWM value sent to the AprilTags from the base station. This is implemented using two ROS nodes [base_exec](https://github.com/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_basestation_pkg/arg_basestation_pkg/base_exec.py) and [io_controller](https://github.com/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_basestation_pkg/arg_basestation_pkg/io_controller.py).
 
 # Base Station Doors State Machine
 ![doors_SM drawio](https://github.com/user-attachments/assets/b742a786-c64c-44cf-b564-8a3e9c5bad5e)
