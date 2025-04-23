@@ -167,3 +167,26 @@ PX4_SIM_MODEL=${PX4_SIM_MODEL:=x500_mono_cam_down_lidar}
 ```
 
 >**Note** Ensure the px4_sitl has been built with `make px4_sitl` prior to performing this step
+
+## Run the Launch File
+
+Navigate to the 2024 ARG-Drone ROS2 workspace at `ARG-Drone-2024-2025/arg_workspace_2024`
+
+build and source 
+
+```bash
+colcon build
+source install/setup.bash
+```
+
+Launch the simulation
+
+```bash
+ros2 launch arg_drone.launch.py
+```
+
+This will launch the Micro XRCE-DDS Agent, the simulation with the vinyl landing target, rqt_image_view for the image viewer, and all ROS2 nodes necessary to control the drone.  
+
+You will then need to start QGroundControl and plan a mission from there. If running on the same machine it should connect automatically. The custom mission with precision landing mode should  be listed as an available mode within there. 
+
+Instructions on using QGroundControl to plan an execute a mission with precision landing can be found [here]()
