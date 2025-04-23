@@ -8,8 +8,8 @@
 ## Installation/Dependencies
 * [Raspberry Pi 4 Setup](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Raspberry-Pi-Setup)
 * [ROS2 Installation](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/ROS2-Humble-Installation)
-* [Other dependencies]()
-* [Development Environment Setup]()
+* [Other dependencies](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Additional-Dependencies-(Drone))
+* [Development Environment Setup](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Development-Environment-Setup-&-Building-the-Workspace)
 
 ## Hardware
 * [IR Lighting System](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/IR-Lighting-System)
