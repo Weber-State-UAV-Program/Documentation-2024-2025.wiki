@@ -82,16 +82,19 @@ Initialize and update submodules
 ```bash
 git submodule update --init --recursive
 ```
+Before building the ROS2 packages, there is a slight bug that must be taken care of in the px4_ros2_cpp ROS2 package. In the version that is used by this project, there is an extra "+" sign in the home_position.hpp file. Once that is removed the package should build without error. This fix is only necessary any time the package submodules are updated or the workspace is freshly cloned. 
+
+The error is at line 30 in the file at `px4-ros2-interface-lib/px4_ros2_cpp/include/px4_ros2/vehicle_state/home_position.hpp`
 
 build the ROS2 packages
 
 ```bash
 colcon build
 ```
-Ensure that all packages build without error. It may be necessary to build  the px4_msgs and arg_interfaces packages first with
+Ensure that all packages build without error. It may be necessary to build the px4_msgs px4_ros2_cpp and arg_interfaces packages first with
 
 ```bash
-colcon build --packages-select px4_msgs
+colcon build --packages-select px4_msgs px4_ros2_cpp arg_interfaces
 ```
 Source the setup files before attempting to build the rest of the packages 
 
