@@ -83,4 +83,19 @@ Initialize and update submodules
 git submodule update --init --recursive
 ```
 
+build the ROS2 packages
+
+```bash
+colcon build
+```
+Ensure that all packages build without error. It may be necessary to build  the px4_msgs and arg_interfaces packages first with
+
+```bash
+colcon build --packages-select px4_msgs
+```
+Source the setup files before attempting to build the rest of the packages 
+
+```bash
+source install/setup.bash
+```
 
