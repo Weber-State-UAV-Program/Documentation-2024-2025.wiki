@@ -40,4 +40,4 @@ This diagram illustrates what conditions need to be met to control the PWM value
 # Base Station Doors State Machine
 ![doors_SM drawio](https://github.com/user-attachments/assets/b742a786-c64c-44cf-b564-8a3e9c5bad5e)
 
-This diagram represents the state machine logic used to open and close the doors of the base station. More details can be found [here](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Base-Station-ROS-Network#opening-and-closing-the-doors)
+This diagram represents the state machine logic used to open and close the doors of the base station. More details can be found [here](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Base-Station-ROS-Network#opening-and-closing-the-doors).
