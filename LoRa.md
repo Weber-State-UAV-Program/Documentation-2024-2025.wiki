@@ -25,6 +25,7 @@ The UARTs on the Base Station Lora were not re-mapped. The serial MAVLink data c
 |PA3| RX|
 |PA2| TX|
 <img width="930" alt="basestation_lora" src="https://github.com/user-attachments/assets/d8a8fff2-65b0-4073-8b35-296fee4ca8a7" />
+
 ![IMG_2196](https://github.com/user-attachments/assets/bbf9fec2-944c-41b0-8faf-bd0b8fa1abed)
 
 
