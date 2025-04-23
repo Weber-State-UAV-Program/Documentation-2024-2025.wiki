@@ -4,7 +4,7 @@ This page will go over how to set up the development environment for our ROS2 wo
 ## Pre-Requisites
 * Ubuntu 22.04 
 * ROS2 Humble Installed ([installation instructions](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/ROS2-Humble-Installation))
-* Dependency Installation ([installation instructions]
+* Dependency Installation ([installation instructions](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Additional-Dependencies-(Drone))
 
 # Installing PX4 Autopilot
 
