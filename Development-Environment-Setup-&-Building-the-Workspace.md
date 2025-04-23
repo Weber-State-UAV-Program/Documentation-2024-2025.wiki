@@ -32,7 +32,7 @@ Run the ubuntu.sh bash script to install everything.
 ```bash
 bash ./Tools/setup/ubuntu.sh
 ```
->**IMPORTANT**Reboot the computer to finish installation
+>**IMPORTANT** At this point you must reboot the computer to finish installation
 
 PX4 should now be installed. Ensure that it can be built and the simulation started by running:
 
