@@ -18,7 +18,7 @@ This is the serial connection used to facilitate the MAVLink connection between 
 
 ## Base Station LoRa
 
-The UARTs on the Base Station Lora were not re-mapped. The serial MAVLink data comes from the following UART Pins. 
+The UARTs on the Base Station Lora were not re-mapped. The serial MAVLink data comes from the following UART Pins. The full KiCAD folder for the base station LoRa can be found [here](https://github.com/Weber-State-UAV-Program/ARG-Drone-2024-2025/tree/main/pcb-design-jack/pcb-design-jack/basestation_pdb/basestation_lora/basestation_lora).
 
 |Pin|Purpose|
 |---|-------|
