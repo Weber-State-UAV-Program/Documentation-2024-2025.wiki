@@ -41,3 +41,49 @@ sudo cmake --build build/default --target install
 
 > **INFO:**  More information on building and installing the MAVSDK Library can be found [here](https://mavsdk.mavlink.io/main/en/cpp/guide/build.html)
 
+## eProsima uXRCE-DDS Agent Installation
+
+The uXRCE-DDS Agent can be installed using the following commands. 
+
+```bash
+git clone -b v2.4.2 https://github.com/eProsima/Micro-XRCE-DDS-Agent.git
+cd Micro-XRCE-DDS-Agent
+mkdir build
+cd build
+cmake ..
+make
+sudo make install
+sudo ldconfig /usr/local/lib/
+```
+
+> **INFO:** More information on the uXRCE-DDS Agent can be found in eProsima documentation [here](https://micro-xrce-dds.docs.eprosima.com/en/latest/installation.html#installing-the-agent-standalone)
+
+## OpenCV Installation
+
+OpenCV is required by the AprilTag ROS2 nodes and must be installed in order to avoid build conflicts when the ROS2 workspace is built. 
+
+### 1. Build Core Modules
+```bash
+# Install minimal prerequisites (Ubuntu 18.04 as reference)
+sudo apt update && sudo apt install -y cmake g++ wget unzip
+
+# Download and unpack sources
+wget -O opencv.zip https://github.com/opencv/opencv/archive/4.x.zip
+unzip opencv.zip
+
+# Create build directory
+mkdir -p build && cd build
+
+# Configure
+cmake  ../opencv-4.x
+
+# Build
+cmake --build .
+```
+
+### 2. Verify Installation 
+
+```bash
+pkg-config --modversion opencv4
+```
+Ensure that a version >= 4.5 is displayed. 
