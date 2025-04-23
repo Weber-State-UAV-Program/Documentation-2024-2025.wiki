@@ -4,7 +4,7 @@ This page will go over how to set up the development environment for our ROS2 wo
 ## Pre-Requisites
 * Ubuntu 22.04 
 * ROS2 Humble Installed ([installation instructions](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/ROS2-Humble-Installation))
-* Dependency Installation ([installation instructions](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Additional-Dependencies-(Drone))
+* Dependency Installation ([installation instructions](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Additional-Dependencies-(Drone)))
 
 # Installing PX4 Autopilot
 
@@ -66,3 +66,21 @@ make
 sudo make install
 sudo ldconfig /usr/local/lib/
 ```
+
+## Building the workspace
+
+Clone the ARG-Drone project repository to the development machine, and navigate to the project directory.
+
+```bash
+git clone git@github.com:Weber-State-UAV-Program/ARG-Drone-2024-2025.git --recursive
+cd ARG-Drone-2024-2025
+```
+>**INFO** Ensure you have appropriate access rights to the Weber-State-UAV-Program organization and the ARG-Drone-2024-2025 project repository. 
+
+Initialize and update submodules
+
+```bash
+git submodule update --init --recursive
+```
+
+
