@@ -147,3 +147,23 @@ List of Models
 |apriltag|Simple flat world with the basestation model|
 |apriltag_simple|Simple flat world with the vinyl landing target model|
 
+Once the models have been added to the simulation environment, we must add the sim target to PX4. 
+
+Add a file called 4016_gz_x500_mono_cam_down_lidar to the list of airframes in the folder `PX4-Autopilot/build/px4_sitl_default/etc/init.d-posix/airframes`
+
+Add the following content 
+
+```ini
+#!/bin/sh
+#
+# @name Gazebo x500 mono cam
+#
+# @type Quadrotor
+#
+
+PX4_SIM_MODEL=${PX4_SIM_MODEL:=x500_mono_cam_down_lidar}
+
+. ${R}etc/init.d-posix/airframes/4001_gz_x500
+```
+
+>**Note** Ensure the px4_sitl has been built with `make px4_sitl` prior to performing this step
