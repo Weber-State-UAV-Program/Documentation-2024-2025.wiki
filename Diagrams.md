@@ -32,6 +32,11 @@ This diagram illustrates the coordinate frames and how they relate to each other
 
 This diagram shows the flow of logic as implemented in [precision_land.cpp](https://github.com/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_drone_pkg/src/precision_land.cpp)
 
+# PI Control Loop
+<img width="721" alt="PI_controller" src="https://github.com/user-attachments/assets/82607ed4-9745-4b55-9747-f9b8cba0c7db" />
+
+We use the above PI control loop in order to help the drone precisely self-center over the AprilTags as it goes through each state of the Precision Landing Mode. The finalized gains that were chosen for the P and I components are 1.2 and 0.05, respectively. 
+
 # IR Illumination Flow Diagram
 ![LattePanda_IR_SM drawio](https://github.com/user-attachments/assets/86fdc7f9-df87-4822-9bf2-2888e5293a6d)
 
