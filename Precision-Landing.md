@@ -278,3 +278,5 @@ void PrecisionLandDemo::detectionCallback(const apriltag_msgs::msg::AprilTagDete
   }
 }
 ```
+
+The full code for this node can be found [here](https://github.com/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/arg_workspace_2024/src/arg_drone_pkg/src/precision_land.cpp)
