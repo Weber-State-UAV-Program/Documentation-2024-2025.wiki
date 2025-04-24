@@ -1,3 +1,34 @@
 # Procedure
+## Test Board
+We initially started our flight tests with a test board with approximately the same measurements as the ones on the base station. This was done to reduce the potential damage done to both the drone and the base station.
+![test_board](https://github.com/user-attachments/assets/3d23fa36-e55e-4743-b03b-1bffcee71498)
+
+Once parameters were tuned enough to land inside the test board troughs with 100% accuracy, we decided to move to testing on the base station.
+
+## Base Station Testing
+We started testing on the base station with pretty conservative gains for our PI control loop. We finalized on the following parameters:
+| Parameter                               | Value     |
+|-----------------------------------------|-----------|
+| `rtl_height`                            | 5.0       |
+| `descend_velocity`                      | 0.25      |
+| `p_vel_gain_x`                          | 1.2       |
+| `p_vel_gain_y`                          | 1.2       |
+| `i_vel_gain_x`                          | 0.05      |
+| `i_vel_gain_y`                          | 0.05      |
+| `i_clamp`                               | 0.3       |
+| `position_reached_error_threshold`      | 0.1       |
+| `velocity_reached_error_threshold`      | 0.15      |
+| `goto_position_reached_error_threshold` | 0.5       |
+| `goto_velocity_reached_error_threshold` | 0.3       |
+| `yaw_reached_error_threshold_deg`       | 8.0       |
+| `yaw_offset_deg`                        | 0.0       |
+| `tag_timeout_seconds`                   | 5.0       |
+| `max_xy_velocity`                       | 0.20      |
+| `min_state_time_seconds`                | 3.0       |
+| `enable_delta_error_logging`            | false     |
+| `logging_folder_path`                   | "/home/argdrone/ARG-Drone/arg_workspace_2024/PrecisionLandingLogs/actual_flights" |
+
 # Results
+The results we got using the above parameters are listed here:
 [Results Spreadsheet](https://docs.google.com/spreadsheets/d/1D3l_m0kGte_v5kp7Ruzj0trB3vSdLStc5RsNimF8BDw/edit?gid=0#gid=0)
+
