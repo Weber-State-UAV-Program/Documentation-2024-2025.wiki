@@ -28,7 +28,7 @@ Calibration of the IMUs, Compass, Gyroscopes is periodically necessary. Any time
 - [Level Horizon Calibration](https://docs.px4.io/main/en/config/level_horizon_calibration.html)
 - [ESC Calibration](https://docs.px4.io/main/en/advanced_config/esc_calibration.html)
 
-A full list of setup and configuration can be found [here](https://docs.px4.io/main/en/config/)
+>**INFO** A full list of setup and configuration can be found [here](https://docs.px4.io/main/en/config/)
 
 
 ## Configuration
@@ -37,3 +37,20 @@ PX4 Configuration parameters can be set from the QGroundControl `Parameters` pag
 
 |Parameter|Value|Default Value|Description|
 |---------|-----|-------------|-----------|
+|BAT1_SOURCE| External| Power Module| Determines where the FC gets its battery voltage information. External, since the battery data is coming 'Externally' via MAVLink form the PI.|
+|EKF2_HGT_REF|Range sensor| Barometric Pressure| Determines which altitude source the EKF2 module will attempt to converge toward.|
+|EKF2_RNG_POS_X| 0.05 | 0.0 | The X offset of the range finder from the vehicle center of gravity.|
+|EKF2_RNG_POS_Y| 0.012 | 0.0 | The Y offset of the range finder form the vehicle center of gravity.|
+|GPS_1_CONFIG| Disabled | GPS1 | Serial configuration for Main GPS|
+|MAV_1_CONFIG| GPS 2 | Disabled | Serial configuration for MAVLink (instance 1)|
+|MAV_1_MODE| Normal | N/A | MAVLink Mode for instance 1|
+|MAV_1_RATE| 1200 B/s | N/A | Maximum MAVLink sending rate for instance 1 | 
+|RTL_DESCEND_ALT| 5.0 | 30.0 | Return mode loiter altitude|
+|RTL_LAND_DELAY| 2.0 | 0.0 | Return mode delay |
+|RTL_RETURN_ALT | 5.0 | Return mode return altitude|
+|SENS_EN_LL40LS| I2C | Disabled | Lidar-Lite Sensor enable on I2C port|
+|SER_GPS2_BAUD| 57600 8N1 | AUTO | Baud for GPS 2 serial port | 
+|UXRCE_DDS_CFG| TELEM 2 | Disabled | Serial configuration for the UXRCE-DDS Client | 
+|UXRCE_DDS_SYNCC| Enabled | Disabled | Enable uXRCE-DDS system clock syncronization| 
+
+All other parameters are either default value, OR were modified during calibration and airframe setup. a full reference of the final PX4 parameters can be found [here](https://github.com/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/PX4/purple_drone_params.params)
