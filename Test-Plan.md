@@ -6,6 +6,8 @@ We initially started our flight tests with a test board with approximately the s
 Once parameters were tuned enough to land inside the test board troughs with 100% accuracy, we decided to move to testing on the base station.
 
 ## Base Station Testing
+![AprilTags](https://github.com/user-attachments/assets/d4363202-34aa-47b5-9e68-ce70505977bd)
+
 We started testing on the base station with pretty conservative gains for our PI control loop. We finalized on the following parameters:
 | Parameter                               | Value     |
 |-----------------------------------------|-----------|
