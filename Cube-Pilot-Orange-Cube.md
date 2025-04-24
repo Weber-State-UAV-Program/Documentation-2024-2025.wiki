@@ -2,13 +2,15 @@ The flight computer used for this project is the Cube Pilot Orange Cube Plus. Th
 
 It requires a 5V 2.5A power supplied via its POWER1 port. 
 
-![image](https://github.com/user-attachments/assets/4bf19198-7ec4-4b09-8003-e80bf57e2747)
+<img src="https://github.com/user-attachments/assets/4bf19198-7ec4-4b09-8003-e80bf57e2747" width="300">
+
 
 ## Cube Interfaces
 
 We are utilizing the following interfaces of the Orange Cube to facilitate flight. 
 
-![image](https://github.com/user-attachments/assets/608b0b93-d5ba-4c73-9747-be3c5ee653d7)
+<img src="https://github.com/user-attachments/assets/608b0b93-d5ba-4c73-9747-be3c5ee653d7" width="300">
+
 
 |Port|Purpose|
 |----|-------|
@@ -24,3 +26,5 @@ We are utilizing the following interfaces of the Orange Cube to facilitate fligh
 |MAIN OUT 2| ESC 2|
 |MAIN OUT 3| ESC 3|
 |MAIN OUT 4| ESC 4| 
+
+>**INFO** The pinouts for each individual port on the Orange Cube can be found [here](https://docs.px4.io/main/en/flight_controller/cubepilot_cube_orange.html#pinouts)
