@@ -47,7 +47,7 @@ PX4 Configuration parameters can be set from the QGroundControl `Parameters` pag
 |MAV_1_RATE| 1200 B/s | N/A | Maximum MAVLink sending rate for instance 1 | 
 |RTL_DESCEND_ALT| 5.0 | 30.0 | Return mode loiter altitude|
 |RTL_LAND_DELAY| 2.0 | 0.0 | Return mode delay |
-|RTL_RETURN_ALT | 5.0 | Return mode return altitude|
+|RTL_RETURN_ALT | 5.0 | 60.0 |Return mode return altitude|
 |SENS_EN_LL40LS| I2C | Disabled | Lidar-Lite Sensor enable on I2C port|
 |SER_GPS2_BAUD| 57600 8N1 | AUTO | Baud for GPS 2 serial port | 
 |UXRCE_DDS_CFG| TELEM 2 | Disabled | Serial configuration for the UXRCE-DDS Client | 
