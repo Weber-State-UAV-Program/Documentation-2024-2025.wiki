@@ -82,7 +82,7 @@ bash ./PX4-Autopilot/Tools/setup/ubuntu.sh
 make cubepilot_cubeorangeplus boardconfig
 ```
 1. Navigate to `drives->RC` and ensure that `crsf_rc` is checked
-2. Navigate to `modules->mavlink` and select the option that says '(common) Mavlink dialect'. Select this and update it to 'development'
+2. Navigate to `modules->mavlink` and select the option that says '(common) Mavlink dialect'. Select this and update it to 'development'. It should now say '(development) Mavlink dialect'. This is necessary for the Custom modes implemented in ROS2 to appear within QGC for activation. 
 
 You may now save the configuration and exit. 
 
