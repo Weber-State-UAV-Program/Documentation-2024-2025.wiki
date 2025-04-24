@@ -1,4 +1,4 @@
-The uXRCE-DDS bridge allows all uORB topics (within the [reference](https://github.com/PX4/PX4-Autopilot/blob/main/src/modules/uxrce_dds_client/dds_topics.yaml)) used within PX4 to be available as ROS2 Topics. However, using this topics to control the drone can be quite convoluted without a solid understanding of the underlying PX4 firmware. Thus we are using the ROS2-PX4 interface library to abstract some of this. 
+The uXRCE-DDS bridge allows all uORB topics (within the [reference](https://github.com/PX4/PX4-Autopilot/blob/main/src/modules/uxrce_dds_client/dds_topics.yaml)) used within PX4 to be available as ROS2 Topics. However, knowing which topic to publish to, and what to publish to reliably control the drone can be quite convoluted without a solid understanding of the underlying PX4 firmware. Thus we are using the ROS2-PX4 interface library to abstract some of this. 
 
 - [ROS2-PX4 Interface Library Github](https://github.com/Auterion/px4-ros2-interface-lib)
 - [ROS2-PX$ Interface Documentation](https://docs.px4.io/main/en/ros2/px4_ros2_interface_lib.html)
