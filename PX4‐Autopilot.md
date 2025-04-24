@@ -54,3 +54,46 @@ PX4 Configuration parameters can be set from the QGroundControl `Parameters` pag
 |UXRCE_DDS_SYNCC| Enabled | Disabled | Enable uXRCE-DDS system clock syncronization| 
 
 All other parameters are either default value, OR were modified during calibration and airframe setup. a full reference of the final PX4 parameters can be found [here](https://github.com/Weber-State-UAV-Program/ARG-Drone-2024-2025/blob/main/PX4/purple_drone_params.params)
+
+## Custom Firmware Build
+
+A custom build of the PX4-Autopilot firmware may be required to enable some features. Features we use are CSRF (Crossfire) Radio Telemetry, as well as enabling the use of development MAVLink messages in order activate the custom modes we've implemented in ROS2. To configure and build PX4 enabling these features follow the instructions below. 
+
+### Download the PX4 Source Code
+
+```bash
+git clone https://github.com/PX4/PX4-Autopilot.git --recursive
+cd PX4-Autopilot
+```
+
+### Checkout v1.15.3
+```bash
+git checkout v1.15.3
+make submodulesclean
+```
+### Install 
+
+```bash
+bash ./PX4-Autopilot/Tools/setup/ubuntu.sh
+```
+
+### Launch the Board Configuration Tool
+```bash
+make cubepilot_cubeorangeplus boardconfig
+```
+1. Navigate to `drives->RC` and ensure that `crsf_rc` is checked
+2. Navigate to `modules->mavlink` and select the option that says '(common) Mavlink dialect'. Select this and update it to 'development'
+
+You may now save the configuration and exit. 
+
+To build the binary firmware for upload to the Orange Cube execute the following command 
+
+```bash
+make cubepilot_cuborangeplus
+```
+
+The corresponding binary `.px4` file will then be in the build directory ready for flashing with QGC. 
+
+
+
+
