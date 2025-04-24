@@ -5,4 +5,6 @@ The flight stack firmware running on the Orange Cube Flight Computer is PX4-Auto
 
 >**INFO** It is HIGHLY recommended that you read through the [basic concepts](https://docs.px4.io/main/en/getting_started/px4_basic_concepts.html) as well as the [ROS2 User Guide](https://docs.px4.io/v1.15/en/ros2/user_guide.html) to get a fundamental understanding of PX4 and using it with ROS2. 
 
->**WARNING** This project uses v1.15.3 of the PX4-Autopilot software. PX4 is under consistent and heavy development, especially the ROS2 interface side. Ye be warned. 
+
+> [!WARNING]
+> This project uses v1.15.3 of the PX4-Autopilot software. PX4 is under consistent and heavy development, especially the ROS2 interface side. Ye be warned. 
