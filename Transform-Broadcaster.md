@@ -1,0 +1,1 @@
+The transform broadcaster node is responsible for publishing all relevant transform data to the `/tf` topic. The [precision landing] node uses this data in order to calculate a valid landing target. The transform tree is
