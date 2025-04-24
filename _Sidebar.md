@@ -14,6 +14,7 @@
 ## Hardware
 * [IR Lighting System](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/IR-Lighting-System)
 * [LattePanda Delta3](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/LattePanda-Delta3)
+* [Raspberry PI]()
 * [LoRa](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/LoRa)
 * [Cube Pilot Orange Cube (FC)](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Cube-Pilot-Orange-Cube)
 * [Drone Peripherals](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Drone-Peripherals)
