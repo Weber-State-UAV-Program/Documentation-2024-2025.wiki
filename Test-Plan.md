@@ -49,6 +49,6 @@ We tested with these parameters in simulation in order to log the results and se
 This is an image of the same flight but shows the safety zones and the actual error in X, Y, and Yaw:
 ![unnamed](https://github.com/user-attachments/assets/96ea278d-e603-4728-93ac-e41df4031d8d)
 
-To see/update our current results from flight testing, see the following spreadsheet.
+To see/update our current results from flight testing, see the following spreadsheet:
 [Results Spreadsheet](https://docs.google.com/spreadsheets/d/1D3l_m0kGte_v5kp7Ruzj0trB3vSdLStc5RsNimF8BDw/edit?gid=0#gid=0)
 
