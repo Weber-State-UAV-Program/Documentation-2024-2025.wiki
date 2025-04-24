@@ -107,7 +107,7 @@ The center target is the state where we switch from position set-points to veloc
       }
 ```
 
-The `GetVelocitySetpoint()` function is called to calculated the x and y velocity setpoint. It is passed `dt_s` which is the time that has passed since it was last called.
+The `GetVelocitySetpoint()` function is called to calculated the x and y velocity setpoint. It is passed `dt_s` which is the time that has passed since it was last called. `dt_s` is required for the integral portion of this controller. 
 
 ```c++
 Eigen::Vector2f PrecisionLandDemo::GetVelocitySetpoint(float dt_s)
