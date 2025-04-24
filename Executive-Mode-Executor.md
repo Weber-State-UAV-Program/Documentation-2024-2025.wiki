@@ -100,8 +100,8 @@ The `runState()` function is called each time a state or mode needs to be run. W
 Modes are activated by using the `scheduleMode` method. You must pass the ID of the mode to be activated, as well as a callback to execute upon completion of the mode. In this case, we are activating `mission` mode
 
 ```c++
-       scheduleMode(
-          _mission_id, [this](px4_ros2::Result result) {
-            runState(State::PrecisionLand, result);
-          });
+scheduleMode(
+  _mission_id, [this](px4_ros2::Result result) {
+  runState(State::PrecisionLand, result);
+});
 ```
