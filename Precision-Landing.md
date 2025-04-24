@@ -140,3 +140,141 @@ Eigen::Vector2f PrecisionLandDemo::GetVelocitySetpoint(float dt_s)
 
 This is the implemented PI controller. The integral term is clamped to prevent integral windup, and the output velocity is clamped to restrict the response of the drone to relatively slow corrections to keep the AprilTags in frame. 
 
+### Orient Target
+
+The orient target state performs an initial orientation of the drone before beginning descent. This is to ensure that the drone yaw is at least roughly alight so that aggressive corrections are not required during descent. 
+
+```c++
+    case State::OrientingTarget: {
+      //if we dont have our yaw target based on a tag, just stay put
+      if (!checkTagTimeout()){
+        Eigen::Vector2f velocity_setpoint = GetVelocitySetpoint(dt_s);
+
+        if (!_approach_target_yaw_set){
+          _approach_target_yaw = _yaw_setpoint; 
+          _approach_target_yaw_set = true; 
+        }
+
+        logDeltaErrors(velocity_setpoint);
+
+        _trajectory_setpoint->update(Eigen::Vector3f(velocity_setpoint.x(), velocity_setpoint.y(), 0.0), std::nullopt, _approach_target_yaw); 
+      }
+      else 
+      {
+        // stay put. 
+        _trajectory_setpoint->update(Eigen::Vector3f::Zero()); 
+      }
+
+      Eigen::Vector3f target_position(_landing_target_position.x(), 
+                                     _landing_target_position.y(), 
+                                     _vehicle_local_position->positionNed().z());
+
+      //If we are centered, oriented, and have spent enough time in this state, descend.                 
+      if (min_time_elapsed && 
+          orientationReached(_approach_target_yaw) && 
+          positionReached(target_position, _position_reached_error_threshold, _velocity_reached_error_threshold)) {
+        _state = State::DescendingTarget;
+      }
+      break; 
+    }
+```
+
+### Descend Target
+
+The descend target state couples all previous states into one. It continuously centers using the PI control loop, and adjusts the yaw based on the orientation of the latest tag detection.
+
+```c++
+    case State::DescendingTarget: {
+        // Check if we have a recent tag detection
+        if (!checkTagTimeout()) {
+          Eigen::Vector2f velocity_setpoint = GetVelocitySetpoint(dt_s);
+
+          //log delta errors
+          logDeltaErrors(velocity_setpoint);
+
+          //if we are already at the target orientation, no need to yaw. 
+          if(!orientationReached(_yaw_setpoint)){
+            _trajectory_setpoint->update(Eigen::Vector3f(velocity_setpoint.x(), velocity_setpoint.y(), _descend_velocity), std::nullopt, _yaw_setpoint); 
+          }
+          else{
+            _trajectory_setpoint->update(Eigen::Vector3f(velocity_setpoint.x(), velocity_setpoint.y(), _descend_velocity)); 
+          }
+          
+          if (_land_detected->landed()) {
+              _state = State::Finished;
+          } 
+        }
+        else {
+            //maintain current position
+            _trajectory_setpoint->update(Eigen::Vector3f::Zero()); 
+        }
+        break;
+      }
+    case State::Finished: {
+      if (_enable_delta_error_logging && _log_file.is_open()) {
+        _log_file.close();
+      }
+      ModeBase::completed(px4_ros2::Result::Success);        
+      break;
+    }
+```
+
+Once the flight computer indicates that a landing has been detected, we move into the finished state, which is essentially a placeholder for no action. 
+
+
+### Apriltag Detection 
+
+The apriltag detection callback is executed each time an apriltag is detected by the apriltag_ros node. Tag detections are published to the `/detections` topic, to which the precision landing node is subscribed. Tags are prioritized based on their size. ID: 3 is the smallest tag, followed by ID: 4. IDs 1 and 2 are the same size, so the priority order of these detections does not matter. 
+
+```c++
+void PrecisionLandDemo::detectionCallback(const apriltag_msgs::msg::AprilTagDetectionArray::SharedPtr msg)
+{
+  if (!msg->detections.empty()) {
+    _last_detection_time = _node.get_clock()->now();
+
+    //priority order of tags
+    std::vector<int> priority_order = {3, 4, 1, 2};
+
+    std::vector<int> tag_ids;
+    for (const auto& detection : msg->detections) {
+        tag_ids.push_back(detection.id);
+    }
+
+    int target_tag_id = -1;
+    for (int id : priority_order) {
+      if (std::find(tag_ids.begin(), tag_ids.end(), id) != tag_ids.end()) {
+        target_tag_id = id;
+        break;
+      }
+    }
+
+    if (target_tag_id != -1) 
+    {
+      geometry_msgs::msg::TransformStamped transform;
+      rclcpp::Time detection_time(msg->header.stamp.sec, msg->header.stamp.nanosec); 
+
+      try{
+        std::string target_frame = "target:" + std::to_string(target_tag_id);
+        transform = _tf_buffer->lookupTransform(_local_frame, target_frame, detection_time, 20ms);
+      }
+      catch(const std::exception& e)
+      {
+        RCLCPP_ERROR(_node.get_logger(), "Error looking up transform: %s", e.what());
+        return; 
+      }
+
+      //update the landing target position
+      _landing_target_position = Eigen::Vector2f(transform.transform.translation.x, transform.transform.translation.y);
+      
+      //update yaw based on tag orientation
+      _yaw_setpoint = px4_ros2::quaternionToYaw(Eigen::Quaternionf(transform.transform.rotation.w, transform.transform.rotation.x, transform.transform.rotation.y, transform.transform.rotation.z));
+
+      //apply yaw offset
+      _yaw_setpoint += px4_ros2::degToRad(_yaw_offset_deg); 
+
+      _integral_error_x = 0.0f;
+      _integral_error_y = 0.0f;
+    }
+  }
+}
+```
