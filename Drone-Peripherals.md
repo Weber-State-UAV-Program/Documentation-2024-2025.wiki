@@ -21,7 +21,7 @@ This peripheral interfaces with the on-board raspberry pi over USB. It is config
 
 ## GPS
 
-The GPS used in this project is the Here3 GPS. It interfaces with the flight controller using the CAN protocol. Configuration of this peripheral is done within the PX4 configuration parameters. 
+The GPS used in this project is the Here3 GPS. It interfaces with the flight controller using the CAN protocol. Configuration of this peripheral is done within the PX4 configuration parameters, as described [here]
 
 ![image](https://github.com/user-attachments/assets/f2f0f7d8-2644-4a02-a033-e8e35f7bc574)
 
