@@ -29,6 +29,17 @@ We started testing on the base station with pretty conservative gains for our PI
 | `logging_folder_path`                   | "/home/argdrone/ARG-Drone/arg_workspace_2024/PrecisionLandingLogs/actual_flights" |
 
 # Results
-The results we got using the above parameters are listed here:
+We were able to test 7 full mission flights using these parameters and got the following results:
+| Metric                     | Value     |
+|---------------------------|-----------|
+| # of Tests                | 7         |
+| % in Troughs              | 85.71%    |
+| Avg X Error (cm)          | 2.57      |
+| Avg Y Error (cm)          | -1.43     |
+| Max X Error (cm)          | 13        |
+| Max Y Error (cm)          | -10       |
+| Error Tolerance in X (cm) | ±15       |
+| Error Tolerance in Y (cm) | ±5        |
+
 [Results Spreadsheet](https://docs.google.com/spreadsheets/d/1D3l_m0kGte_v5kp7Ruzj0trB3vSdLStc5RsNimF8BDw/edit?gid=0#gid=0)
 
