@@ -108,4 +108,4 @@ scheduleMode(
 
 >**INFO:** More information on mode executors and custom modes can be found [here](https://docs.px4.io/main/en/ros2/px4_ros2_control_interface.html)
 
->**INFO:** Examples using the ROS2-PX4 Interface library can be found [here](https://github.com/Auterion/px4-ros2-interface-lib/tree/main/examples/cpp)
+>**INFO:** Some examples and additional information on using the ROS2-PX4 Interface library can be found [here](https://github.com/Auterion/px4-ros2-interface-lib/tree/main/examples/cpp)
