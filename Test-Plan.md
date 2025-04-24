@@ -43,5 +43,12 @@ We were able to test 7 full mission flights using these parameters and got the f
 | Error Tolerance in X (cm) | ±15       |
 | Error Tolerance in Y (cm) | ±5        |
 
+We tested with these parameters in simulation in order to log the results and see how close we are actually getting to our target position as we go through the Precision Landing Mode and here are the plots of our position differences in X and Y, and orientation difference in Yaw:
+![xyyaw_difference](https://github.com/user-attachments/assets/99abbbb8-7f12-400a-abe7-98e49445ab14)
+
+This is an image of the same flight but shows the safety zones and the actual error in X, Y, and Yaw:
+![unnamed](https://github.com/user-attachments/assets/96ea278d-e603-4728-93ac-e41df4031d8d)
+
+
 [Results Spreadsheet](https://docs.google.com/spreadsheets/d/1D3l_m0kGte_v5kp7Ruzj0trB3vSdLStc5RsNimF8BDw/edit?gid=0#gid=0)
 
