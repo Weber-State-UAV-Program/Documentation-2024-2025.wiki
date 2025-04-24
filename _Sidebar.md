@@ -16,14 +16,14 @@
 * [LattePanda Delta3](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/LattePanda-Delta3)
 * [LoRa](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/LoRa)
 * [Cube Pilot Orange Cube (FC)](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Cube-Pilot-Orange-Cube)
-* [Drone Peripherals]()
+* [Drone Peripherals](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Drone-Peripherals)
 
 ## Software 
 * [PX4]()
 * [ROS2-PX4 Interface]()
-* [uXRCE-DDS Bridge]()
 * [Precision Landing]()
 * [Executive Mode Executor]()
+* [Transform Broadcaster]()
 * [AprilTags]()
 * [Camera Calibration]()
 * [QGroundControl](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/QGroundControl)
