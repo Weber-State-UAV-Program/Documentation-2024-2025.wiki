@@ -20,7 +20,7 @@ The flight stack firmware running on the Orange Cube Flight Computer is PX4-Auto
 >**INFO** More information on updating the firmware can be found [here](https://docs.px4.io/main/en/config/firmware.html)
 
 ## Calibration
-Calibration of the IMUs, Compass, Gyroscopes is periodically necessary. Any time the drone is set up in a new location, and it is good practice to periodically perform a full calibration. To calibrate the sensor, follow the calibration steps listed for each 
+Calibration of the IMUs, Compass, Gyroscopes is periodically necessary. Any time the drone is set up in a new location it is good practice to periodically perform a full calibration. To calibrate the sensors, follow the calibration steps listed for each 
 
 - [Compass Calibration](https://docs.px4.io/main/en/config/compass.html#complete-calibration)
 - [Accelerometer Calibration](https://docs.px4.io/main/en/config/accelerometer.html)
