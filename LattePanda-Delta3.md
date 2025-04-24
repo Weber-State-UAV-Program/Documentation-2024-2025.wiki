@@ -1,5 +1,9 @@
 The base station hosts an onboard computer titled the LattePanda Delta 3. It manages door logic, processes sensor data in real time, and controls the status of the relays. For more details on the relays, see [2023-2024](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/2023‐2024#base-station).
 
+# Login
+Username : argworkstation
+Password : argworkstation
+
 # Pinout Usage
 The following displays the full pinout of the LattePanda Delta3 alongside the pins that are being used (colored in red) and for what 
 purpose.
