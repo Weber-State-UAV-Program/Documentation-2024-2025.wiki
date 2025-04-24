@@ -6,7 +6,8 @@ The downward facing ranger is used to estimate the drone's altitude during preci
 
 ![image](https://github.com/user-attachments/assets/e12d02a6-dd1d-4afe-850a-d77197b22e55)
 
-The wiring is given as follows
+The wiring is given as follows:
+
 ![image](https://github.com/user-attachments/assets/2e74ca7b-943e-4e2a-93b0-875207af3d2e)
 
 
