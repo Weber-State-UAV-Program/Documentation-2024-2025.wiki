@@ -21,9 +21,11 @@ To connect
 8. Fill in the information for the ESP32 wireless bridge that you would like to connect to. 
 
 Example for Base Station ESP32
+
 ![image](https://github.com/user-attachments/assets/0aeebb69-49f9-45ba-9d35-877da3385d76)
 
 Example for RC Transmitter ESP32
+
 ![image](https://github.com/user-attachments/assets/3e0cb580-dbf5-449a-81cf-162b851e4aa9)
 
 
