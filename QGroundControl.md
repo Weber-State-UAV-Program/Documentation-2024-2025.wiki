@@ -44,6 +44,7 @@ To plan a Mission
 
 The planned mission can now be initiated by selecting the `Mission - Precision Landing` custom mode from the list of available modes. 
 
-
+> [!WARNING] 
+> We recommend not exceeding a takeoff altitude of 10m. Most flight testing was completed with a takeoff altitude of 5m. 
 
 
