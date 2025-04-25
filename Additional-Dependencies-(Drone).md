@@ -96,3 +96,11 @@ If ROS2 has not already been installed, be sure to install it with the instructi
 ```bash
 sudo apt install ros-humble-apriltag-msgs
 ```
+
+## usb_cam Installation 
+
+If ROS2 has not already been installed, be sure to install it with the instructions [here](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/ROS2-Humble-Installation). Then install the usb_cam package using 
+
+```bash
+sudo apt install ros-humble-usb-cam
+```
