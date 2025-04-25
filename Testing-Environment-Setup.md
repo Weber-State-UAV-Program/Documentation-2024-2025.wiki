@@ -37,7 +37,7 @@ The setup is a little more simple for the base station since all it needs to do 
 
 # Plan and Execute a Mission with QGroundControl
 
-Plan and upload a valid mission using QGroundControl. Instructions for this can be found [here](). Once a mission has been uploaded, it can be started by selecting the 'Mission - Precision Landing' Mode from within QGroundControl. The drone should then open the base station doors, takeoff, perform the mission, and then perform a precision landing. 
+Plan and upload a valid mission using QGroundControl. Instructions for this can be found [here](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/QGroundControl). Once a mission has been uploaded, it can be started by selecting the 'Mission - Precision Landing' Mode from within QGroundControl. The drone should then open the base station doors, takeoff, perform the mission, and then perform a precision landing. 
 
 >[!WARNING] 
 > It is HIGHLY recommended to have an operator using the RC transmitter and ready to take over manual control at any point throughout the mission sequence. 
