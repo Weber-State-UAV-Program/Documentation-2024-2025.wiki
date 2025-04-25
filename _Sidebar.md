@@ -26,7 +26,7 @@
 * [Transform Broadcaster](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Transform-Broadcaster)
 * [AprilTags](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/AprilTags)
 * [Camera Calibration](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Camera-Calibration)
-* [QGroundControl](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/QGroundControl)
+* [QGroundControl](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/QGroundControl)
 * [Base Station ROS Network](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Base-Station-ROS-Network)
 
 ## Testing
