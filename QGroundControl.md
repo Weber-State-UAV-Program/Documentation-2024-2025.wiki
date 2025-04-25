@@ -1,4 +1,5 @@
-<img src="https://github.com/user-attachments/assets/096ee47f-4b42-4765-9a2c-05dfd11db4ff" width="300">
+<img src="https://github.com/user-attachments/assets/096ee47f-4b42-4765-9a2c-05dfd11db4ff" width="150">
+
 
 In this project we use QGroundControl to facilitate the ground station and mission planning. This is an open source project that works very well with MAVLink communication systems. Documentation on this project can be found [here](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/index.html)
 
