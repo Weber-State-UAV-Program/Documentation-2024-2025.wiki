@@ -11,6 +11,7 @@ Install the tools for camera calibration in ROS2
 ```bash
 sudo apt install ros-humble-camera-calibration
 sudo apt install ros-humble-image-tools
+```
 
 ## 3. Print out Camera Calibration Checkerboard
 
