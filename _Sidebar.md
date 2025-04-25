@@ -3,7 +3,6 @@
 * [Deliverables](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Deliverables)
 * [Diagrams](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Diagrams)
 * [User Guide](/Weber-State-UAV-Program/Documentation-2024-2025/wiki/User-Guide)
-* [Demo]()
 
 ## Installation/Dependencies
 * [Raspberry Pi 4 Setup](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Raspberry-Pi-Setup)
@@ -23,7 +22,7 @@
 * [PX4](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/PX4%E2%80%90Autopilot)
 * [ROS2-PX4 Interface](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/ROS2%E2%80%90PX4-Interface)
 * [Precision Landing](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Precision-Landing)
-* [Executive Mode Executor]()
+* [Executive Mode Executor](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Executive-Mode-Executor)
 * [Transform Broadcaster](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Transform-Broadcaster)
 * [AprilTags]()
 * [Camera Calibration]()
