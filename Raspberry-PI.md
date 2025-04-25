@@ -2,4 +2,4 @@ To facilitate the ROS2 network, image processing, and control algorithms, a Rasp
 
 The following pins were used from the PI's 40 pin header.  
 
-![image](https://github.com/user-attachments/assets/90d920d6-9ba0-4258-bad1-92d14c51f53a)
+![image](https://github.com/user-attachments/assets/aa14195f-40c5-4084-b873-8d6f8ce6d562)
