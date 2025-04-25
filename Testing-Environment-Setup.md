@@ -21,7 +21,8 @@
 2. Turn on the wifi router and keep it within range of the drone.
 3. Start QGroundControl (QGC).
 4. Wait for the RaspberryPi to bootup (about a minute).
-5. 
+
+Drone setup is complete when the appropriate 'Mission - Precision Land', 'Manual - Open Doors', and 'Manual - Close Doors' modes are available for selection from within QGroundControl. 
 
 # Base Station Setup
 The setup is a little more simple for the base station since all it needs to do for the mission is open and close the doors.
