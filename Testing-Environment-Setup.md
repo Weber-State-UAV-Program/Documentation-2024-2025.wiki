@@ -24,6 +24,8 @@
 
 Drone setup is complete when the appropriate 'Mission - Precision Land', 'Manual - Open Doors', and 'Manual - Close Doors' modes are available for selection from within QGroundControl. 
 
+>**INFO:** If there are any issues with drone setup, ssh into the onboard PI and ensure that all ROS2 services are running. A list of services that should be running can be found [here]
+
 # Base Station Setup
 The setup is a little more simple for the base station since all it needs to do for the mission is open and close the doors.
 1. If using the 12V solar battery as the main power supply, turn the power switch to position 2, else position 1 for auxiliary power.
