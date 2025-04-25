@@ -1,6 +1,6 @@
 Calibration of the under-mounted camera is necessary in order to facilitate accurate pose estimate from the apriltag node. To calibrate the camera follow these steps. 
 
-## 1. [Setup Development Environment](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Development-Environment-Setup-&-Building-the-Workspace) 
+## 1. Setup Development Environment ([instructions](https://github.com/Weber-State-UAV-Program/Documentation-2024-2025/wiki/Development-Environment-Setup-&-Building-the-Workspace)) 
 
 While all steps (specifically those involving PX4) are not required for camera calibration. You must have a working installation of ROS2 Humble and have the ARG-Drone project workspace building without error. 
 
